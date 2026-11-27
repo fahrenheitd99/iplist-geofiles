@@ -30,7 +30,7 @@ Automated build system for `geosite.dat` and `geoip.dat` for routing. Auto-updat
 ---
 
 <details>
-<summary><b>Ruleset for v2rayNG and v2rayN (Click to expand)</b></summary>
+<summary><b>Ruleset for Fluffify, v2rayNG and v2rayN (Click to expand)</b></summary>
 
 <br>
 
