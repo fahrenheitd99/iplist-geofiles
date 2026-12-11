@@ -342,6 +342,16 @@ func transformURL(baseURL string, dataType string) string {
 			u += "?data=" + dataType
 		}
 	}
+
+	// Добавляем wildcard=1 только для доменов, если его ещё нет
+	if dataType == "domains" && !strings.Contains(u, "wildcard=") {
+		if strings.Contains(u, "?") {
+			u += "&wildcard=1"
+		} else {
+			u += "?wildcard=1"
+		}
+	}
+
 	return u
 }
 
@@ -389,21 +399,26 @@ func fetchAndCleanDomains(client *http.Client, url string) ([]string, error) {
 }
 
 func isValidXrayDomain(line string) bool {
-	if strings.HasPrefix(line, "full:") || strings.HasPrefix(line, "domain:") || strings.HasPrefix(line, "keyword:") {
-		parts := strings.SplitN(line, ":", 2)
-		if len(parts) < 2 {
-			return false
-		}
-		return domainPattern.MatchString(parts[1])
+	if strings.HasPrefix(line, "full:") {
+		val := line[5:]
+		return domainPattern.MatchString(val)
+	}
+	if strings.HasPrefix(line, "domain:") {
+		val := line[7:]
+		return domainPattern.MatchString(val)
+	}
+	if strings.HasPrefix(line, "keyword:") {
+		// можно не проверять, но оставим как есть
+		return true
+	}
+	if strings.HasPrefix(line, "regexp:") {
+		_, err := regexp.Compile(line[7:])
+		return err == nil
 	}
 
-	if strings.HasPrefix(line, "regexp:") {
-		parts := strings.SplitN(line, ":", 2)
-		if len(parts) < 2 {
-			return false
-		}
-		_, err := regexp.Compile(parts[1])
-		return err == nil
+	// Поддержка wildcard-доменов вида "*.example.com"
+	if strings.HasPrefix(line, "*.") {
+		return domainPattern.MatchString(line[2:])
 	}
 
 	return domainPattern.MatchString(line)
@@ -416,21 +431,27 @@ func buildGeoSiteEntry(tag string, lines []string) *router.GeoSite {
 	}
 
 	for _, line := range lines {
-		dType := router.Domain_Domain
+		dType := router.Domain_Domain // по умолчанию — wildcard
 		val := line
 
-		if strings.HasPrefix(line, "full:") {
-			dType = router.Domain_Full
+		switch {
+		case strings.HasPrefix(line, "full:"):
+			// Игнорируем "full:", делаем wildcard
+			dType = router.Domain_Domain
 			val = line[5:]
-		} else if strings.HasPrefix(line, "domain:") {
+		case strings.HasPrefix(line, "domain:"):
 			dType = router.Domain_Domain
 			val = line[7:]
-		} else if strings.HasPrefix(line, "regexp:") {
+		case strings.HasPrefix(line, "regexp:"):
 			dType = router.Domain_Regex
 			val = line[7:]
-		} else if strings.HasPrefix(line, "keyword:") {
+		case strings.HasPrefix(line, "keyword:"):
 			dType = router.Domain_Plain
 			val = line[8:]
+		case strings.HasPrefix(line, "*."):
+			// wildcard-домен с "*." — убираем "*." и оставляем Domain_Domain
+			dType = router.Domain_Domain
+			val = line[2:]
 		}
 
 		geo.Domain = append(geo.Domain, &router.Domain{
