@@ -474,6 +474,18 @@ var geoipCategories = []CategoryRule{
 		},
 	},
 	{
+		Tag: "WHATSAPP",
+		BaseURLs: []string{
+			"https://iplist.opencck.org/?format=text&data=cidr4&site=whatsapp.com",
+		},
+	},
+	{
+		Tag: "SIGNAL",
+		BaseURLs: []string{
+			"https://iplist.opencck.org/?format=text&data=cidr4&site=signal.org",
+		},
+	},
+	{
 		Tag: "DISCORD",
 		BaseURLs: []string{
 			"https://iplist.opencck.org/?format=text&data=cidr4&site=discord.com&site=discord.gg&site=discord.media",
