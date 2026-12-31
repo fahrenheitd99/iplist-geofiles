@@ -1,426 +1,633 @@
 
 a
-PRIVATE	home.arparouter.asus.comtplinkwifi.netopenwrt.lan	my.router
+PRIVATErouter.asus.comtplinkwifi.netopenwrt.lan	my.router	home.arpa
 ®
-STEAMsteampowered.comsteamserver.netsteamstatic.comakamaihd.netakamaitechnologies.comsteam-api.comsteam.tvsteamcommunity.com
+STEAMsteam-api.comsteam.tvsteamcommunity.comsteampowered.comsteamserver.netsteamstatic.comakamaihd.netakamaitechnologies.com
 Ο
-ROBLOXluau-lang.org
-roblox.com
-fastly.netluau.orgrbxinfra.comroadblocks.com	roblox.fr	roblox.ph	roblox.skrobloxcorporation.comgoblocks.com
+ROBLOXrbxcdn-cn.com
+rbxcdn.comroadblocks.com	roblox.de	roblox.fr	roblox.ptgooblox.comrblx.comrbxlabs.comro-blox.com
+roblox.netrobloxlabs.cnrobloxmedia.comrobloxrcs.com	roblox.inamazonaws.com	roblox.us	robux.comrowblocks.comluau-lang.orgrbx-stage.com
+roblox.app
+roblox.com	roblox.hu	roblox.phrobloxcorp.comrblx.co	roblox.eu	roblox.jp
 rbx.cn
-roblox.dev
-roblox.orgrobloxmail.com
-di-rbx.comluobu.iorbx.dev	roblox.de	roblox.ukrobloxlabs.cnrobloxtoy.comgooblox.comrobloxlabs.comcloudfront.net
-roblox.latrobloxdev.comrobloxgame.com	robux.comhumancoexperience.com	roblox.cc	roblox.dk	roblox.mxrobloxmedia.comrbx.com	roblox.in	roblox.itrobloxrcs.comrowblocks.comrbxlabs.com	roblox.hu	roblox.pt	roblox.tvrobloxcdn.comrobloxcorp.com
-luobu.info
-rbxcdn.netro-blox.comroblocks.com	roblox.usrobloxuniverse.comtryroblox.comyoumakethegame.comarkoselabs.coblox.com
-rbxtrk.com
-roblox.app	llnwi.netrbx-stage.comrbxcdn-cn.com
-rbxcdn.com	roblox.carobloxtechtalks.comrowblox.com	rbxes.comrbxgame.comrbxinfra.netroblox.co.uk	roblox.kr	roblox.vnroblox.co.jp
-roblox.netrobloxads.comarkoselabs.com
-goblox.com	luobu.orgrblx.com	roblox.cl	roblox.eurobloxengine.comyoumakethegames.comamazonaws.com	luobu.bizrblx.corblx.org	roblox.jp
-…
-AImodelcontextprotocol.compplx.aichatgpt.comclaudeusercontent.comcloudfunctions.netgithubcopilot.comclau.decloudflareaccess.comgithubusercontent.compollo.aix.aiamazonaws.comcursorapi.comintercomassets.comkilo.ai
-openai.org
-claude.appfacebook.comfastly-edge.com
-google.devappcenter.msgrok.commodelcontextprotocol.ioopenai.fundgenerativeai.googlebing.comclaude.sitecursor-cdn.com
-cursor.comintercomcdn.commeta.aimicrosoft.com	auth0.comdeepseek.commodelcontextprotocol.netwithgoogle.combingapis.com
-claude.newnotebook.googleoaiusercontent.comperplexity.aia-msedge.netcursorvm.com	deepl.comgpt3-openai.com	claude.aiclaudemcpcontent.comcloudinary.commeta.comdeepmind.com
-adjust.comappspot.com
-github.com
-google.comgrammarly.ionotebooklm.googletodesktop.comanthropic.comintercom.iomodelcontextprotocol.org	canva.comclaudemcpclient.com	cursor.shlive.netperplexity.comcanva-apps.comclaudepages.devdatadoghq.comelevenlabs.iomicrosoftapp.netdeepmind.google
-claude.comclaudestudio.comoaistatic.com
-openai.comazureedge.net browser-intake-datadoghq.com	fbcdn.netgoogleapis.comgrammarly.com
+rbxtrk.com	roblox.kr	roblox.skrobloxtoy.com
+goblox.com	roblox.cl	roblox.it	roblox.ukrowblox.comrobloxads.comrobloxgame.comrobloxuniverse.comarkoselabs.comblox.comgoblocks.comhumancoexperience.com
+luobu.inforblx.org	roblox.mxrbxgame.comrbxinfra.comroblocks.com	roblox.ccroblox.co.uk
+roblox.devrobloxtechtalks.com
+fastly.netrbxinfra.net
+roblox.orgrobloxdev.comrobloxengine.comrobloxmail.com
+rbxcdn.net	rbxes.com
+roblox.lat	roblox.tvyoumakethegames.comarkoselabs.co	llnwi.netrbx.devrobloxcorporation.comrobloxlabs.comyoumakethegame.com
+di-rbx.com	luobu.bizluobu.io	luobu.org	roblox.ca	roblox.dk	roblox.vnrobloxcdn.comcloudfront.netroblox.co.jptryroblox.comluau.orgrbx.com
+σ
+AIamazonaws.comappcenter.mscloudfunctions.netintercomassets.comlive.netgrammarly.iointercomcdn.compollo.aicanva-apps.com
+google.comgrok.com
+openai.comappspot.comazureedge.netclaudepages.dev
+cursor.comgithubcopilot.comnotebook.googletodesktop.com
+google.dev	cursor.shcursorapi.comfacebook.comfastly-edge.comoaistatic.com
+openai.orga-msedge.net
+claude.appelevenlabs.iogoogleapis.comdeepmind.google
+claude.comcloudinary.com	deepl.commicrosoftapp.net	canva.comchatgpt.comclau.decursor-cdn.comgithubusercontent.commodelcontextprotocol.orgbingapis.comintercom.iometa.ai	auth0.combing.commodelcontextprotocol.ionotebooklm.googleoaiusercontent.com
+claude.newclaude.siteclaudemcpcontent.commodelcontextprotocol.commodelcontextprotocol.netx.aideepmind.com	claude.aiclaudemcpclient.comclaudestudio.comclaudeusercontent.commicrosoft.comcloudflareaccess.comopenai.fundperplexity.comwithgoogle.com
+adjust.comanthropic.com browser-intake-datadoghq.com	fbcdn.netperplexity.aicursorvm.com
+github.comgpt3-openai.comkilo.aimeta.compplx.aigenerativeai.googledatadoghq.comgrammarly.com
+
+DEEPSEEKdeepseek.com
 Ύ
-ANIMEanimego.org
-libria.fun	nyaa.landnyaa.simangalib.org
-anidub.prohentailib.mekodik-add.comkodik-cdn.comkodikdb.commangamirai.comsolodcdn.com
-tracker.wfshikimori.onevideo-ik-ok-ii.xyzaniliberty.top
-jut.sukodik-storage.commangapark.netmyanimelist.net
-anidub.com
-kodik.info
-vrv.coanimetop.infocrunchyroll.comhentaicdn.orgkodikplayer.commangalib.mewstracker.onlineyandexwebcache.organilibria.tvanimevost.orgbato.to	kodik.bizkodikapi.commangahub.ruyummyanime.tv
-amd.onlinekara.su
-έ
-ARTpixiv-recommend.net	pximg.net	rulate.ruarchiveofourown.org
-pixiv.helppixiv.me	pixiv.net	pixiv.orgpixivision.net	vroid.comwattpad.comficbook.netgelbooru.comhentaichan.liveinfinitenovel.eupastela.apppixiv.co.jpvndb.org	wixmp.comads-pixiv.netdeviantart.com	donmai.us	fanbox.ccpixabay.comyounettranslate.combooth.pme621.net
+ANIMEsolodcdn.comyummyanime.tvmangalib.org
+jut.subato.tohentaicdn.org	kodik.biz
+vrv.cohentailib.menyaa.siyandexwebcache.org
+anidub.proanilibria.tvkodikapi.com	nyaa.landkodik-storage.comaniliberty.topmyanimelist.net
+amd.onlinecrunchyroll.comkodikdb.comkodikplayer.comwstracker.onlineanimego.organimevost.org
+kodik.infomangahub.rumangalib.memangamirai.comshikimori.one
+tracker.wf
+anidub.comanimetop.infovideo-ik-ok-ii.xyzkara.sukodik-add.comkodik-cdn.com
+libria.funmangapark.net
+
+ARTgelbooru.compastela.app	pixiv.org	pximg.netarchiveofourown.orgpixabay.com	wixmp.com	fanbox.ccpixivision.netinfinitenovel.eupixiv.co.jppixiv.mewattpad.comfurry34.comdeviantart.com
+pixiv.helpyounettranslate.com\.booru\.org$	donmai.us	pixiv.net	vroid.comads-pixiv.nete621.netficbook.nethentaichan.livepixiv-recommend.net	rulate.rubooth.pmvndb.org
 Έ
-CASINO	7k.casinoaufcasino.com
-vavada.com
-vavada.netcasinohype.comcryptobosscasino.comhacksawgaming.comunlimcasino.comvavada-cdn.net
+CASINOaufcasino.comcasinohype.comcryptobosscasino.comunlimcasino.comvavada-cdn.net
+vavada.com	7k.casinohacksawgaming.com
+vavada.net
 Σ
-DISCORDdiscordhome.comdiscordlist.mediscordpartygames.comdiscordstatus.comdyno.gggoogleapis.com
-discord.ggdiscord.mediadiscordcdn.comdiscordexpert.comdiscordservers.com
-top.ggdiscord.giftsdiscord.storediscordactivities.comdiscordbotlist.comdiscordsays.comdiscordbee.comdiscordmerch.comdiscords.comdiscord.centerdiscord.dev
-discord.stdiscordapp.iodiscordhub.comdiscordlist.spacefindAdiscord.com
-discord.codiscordapp.netdisforge.commee6.xyzdisboard.orgdiscord-activities.comdiscord.toolsdiscordInvites.netdiscordtop.com
-dis.gddiscord.comdiscord.designdiscord.gift
-discord.mediscord.newdiscordapp.com
-
-	EDUCATIONwikiart.orgznanija.comduolingo.comflibusta.isflibusta.netieee.orgmrakopedia.netrefactoring.guru
-q
-FINANCE
-morpho.orgtransferwise.comwise.comaave.comamplitude.comeuler.finance
-²
-GAMESnexusmods.comboombeach.comcenturygames.nethaydaygame.comriotgames.comsupercellstore.com	chess.commodrinth.ggblitz.gg	clash.comcloudflare.netdice.sesquadbusters.comitch.iomodrinth.com
-akamai.netamazonaws.comleagueoflegends.compacloudflare.compvp.netclashmini.com	mo.cosupercell.comsupercellcreators.combrawlstars.comcenturygame.comcloudfront.net
-ea.comrdatasrv.netgamesfirsthelsinki.com
-hayday.comakamaiedge.netclashroyale.comsupercellgames.comsupercellid.comclashofclans.comseeurlpcl.comchesscomfiles.comnexus-cdn.comthelazy.netakamaihd.net
-iesdev.com	itch.zone
-”
-HOSTINGcloudflareperf.comcloudflareresolve.comcloudflareglobal.netcloudflareok.comcloudflare-quic.combitninja.combrowser.run
-cf-ns.sitefoundationdns.orgworkers.devcloudflareprod.comcloudflareresearch.comcloudflare-ech.com	cf-ns.comcfargotunnel.comcftest7.comcftest8.comcloudflare-cn.combitninja.iocf-china.infocloudflare.netcloudflareanycast.netcloudflareclient.comcloudflarestoragegw.comone.onepacloudflare.comcloudlinux.comcloudflareinsights-cn.comcloudflareportal.comimagedelivery.net	pages.dev	warp.pluscloudflare-ipfs.comnamecheap.comcloudflarebrowser.comcloudflaresupport.comfoundationdns.com
-r2.devcloudflare-dns.comcloudflare-gateway.comhetzner.com
-cfl.re
-cftest5.cncloudflarebolt.comcloudflarestatus.comcloudflarestream.comgodaddy.comcloudflare-esni.comcloudflareapps.comcloudflarecn.net)%cloudflare-terms-of-service-abuse.comcloudflare.devcloudflarestaging.comcloudflaretest.comencryptedsni.comfoundationdns.netargotunnel.comcf-ipfs.com
-cftest6.cncloudflare.comdigitalocean.comevery1dns.netcloudflareinsights.comcloudflareregistrar.comcloudflarecp.comcloudflarestorage.comvideodelivery.netcloudflarechallenge.comcloudflaressl.comisbgpsafeyet.comcloudflareaccess.comcloudflarepartners.comtrycloudflare.com	cf-ns.netcloudflare.tvcloudflarechina.cncloudflarepreview.com
-cfdata.orgcloudflarewarp.comcloudflareworkers.com
-cf-ns.tech
-χ
-	JETBRAINSjetbrains.aijetbrains.devjetbrains.orgjetbrains.ru	1e100.netjetbrains.comjetbrains.teamkotl.inkotlinconf.comkotlinlang.orgktor.iomyjetbrains.com
-github.comgoogleusercontent.com	grazie.aiintellij.net	jb.ggjetbrains.netjetbrains.spaceovh.netamazonaws.comjetbrains.com.cntalkingkotlin.comcloudfront.netdatalore.iointellij.comintellij.org
-Η	
+DISCORD
+discord.mediscord.toolsdiscordInvites.netdiscordlist.spacedyno.ggdiscord.designdiscord.mediadiscordapp.comdisboard.orgdiscord-activities.com
+discord.co
+discord.stdiscordbee.comdisforge.comgoogleapis.comdiscord.giftdiscordactivities.comdiscordlist.mediscord.newdiscord.dev
+discord.ggdiscord.giftsdiscordbotlist.comdiscordservers.comdiscord.centerdiscord.comdiscord.storediscordapp.iodiscordcdn.comdiscordstatus.comfindAdiscord.commee6.xyz
+dis.gddiscordhub.comdiscords.comdiscordtop.com
+top.ggdiscordapp.netdiscordhome.comdiscordmerch.comdiscordpartygames.comdiscordsays.comdiscordexpert.com
+Ò
+	EDUCATIONintellij.comktor.ioieee.orgjetbrains.devjetbrains.ruralphlauren.eu
+ui.com	grazie.ai	jb.ggjetbrains.orgkotlinlang.orgamplitude.comjetbrains.netjetbrains.teammrakopedia.nettalkingkotlin.comwise.comintellij.orgjetbrains.spacedatalore.ioeuler.financeflibusta.is
+github.comkotlinconf.comznanija.comcloudfront.net
+morpho.org
+babook.org	1e100.netkotl.inmyjetbrains.comovh.netrefactoring.gurutransferwise.comamazonaws.com	chess.comduolingo.comflibusta.netintellij.netwikiart.orgubnt.comjetbrains.aijetbrains.comjetbrains.com.cnaave.comchesscomfiles.comgoogleusercontent.com
+ϋ
+GAMESrdatasrv.netakamaitechnologies.comblitz.ggclashroyale.comepicgames.comapihaydaygame.comriotgames.comsquadbusters.comsupercellgames.comboombeach.combrawlstars.comclashofclans.com
+ea.comepicgames.comgamesfirsthelsinki.comthelazy.netakamaized.netcenturygames.netepicgames.comstaticexitgames.comgaming-sdk.comphotonindustries.iopvp.net	itch.zonemodrinth.comnexus-cdn.comnexusmods.comakamaihd.netclashmini.comcloudflare.netcloudfront.netdice.seseeurlpcl.comsupercell.comsupercellcreators.comcenturygame.com	clash.com
+hayday.compacloudflare.comsupercellstore.comumamusume.comunrealengine.comakamaiedge.netleagueoflegends.comsupercellid.comitch.iomodrinth.gg
+akamai.netamazonaws.com
+iesdev.com	mo.cophotonengine.io
+‡	
 
-MESSENGERSimolive2.comslack-files.comwhatsappbrand.com
-imo.im
-telesco.peusercontent.devviber.coslack-imgs.comslack-redir.netslackdemo.comtelegram-cdn.org	wa.me	graph.org
-telegra.ph	tx.me	wl.co
-dynect.nett.me
-telega.onewhatsapp.biz	zello.com
-signal.artcontest.com	fbcdn.netton.orgrakuten.comsignal.groupcomments.appquiz.directorytelegram.dog	vbcdn.comfiles-slack-files.com	imoim.netsoftlayer.comwhatsapp-plus.net
-slackb.comwhatsapp.info	fbsbx.comfragment.commessenger.comsignal.link	vbcdn.netsignal.tubetelegram.org	viber.comwhatsapp-plus.infowhatsapp.orgslack-core.comslackhq.comtelegram.spacewhatsapp.comwhatsapp.netwhatsapp.tvslack-msgs.comfacebook.comtelegram.mewhatsapp-plus.meslack-edge.com
-tg.devviber.mecdn-telegram.org	signal.metdesktop.comwhispersystems.org
-signal.orgwhatsapp.ccimostatic.com	slack.comslackcertified.com
+MESSENGERScomments.appquiz.directoryviber.co	zello.comslackdemo.comwhatsapp.orgwhatsapp.tvcontest.comwhatsapp.bizfiles-slack-files.comslack-imgs.comtelegram.dog	fbcdn.netmessenger.comsoftlayer.comt.me
+dynect.net	fbsbx.com
+signal.org
+telegra.ph	wa.mewhatsappbrand.comwhispersystems.orgusercontent.dev	vbcdn.comwhatsapp-plus.infoslack-core.comslack-edge.comtelegram.org
+tg.dev	vbcdn.nettdesktop.comtelegram-cdn.orgslack-files.com
+slackb.comcdn-telegram.orgsignal.grouptelegram.spacewhatsapp-plus.mefragment.comrakuten.com
+telesco.peviber.mewhatsapp-plus.net	slack.comslackcertified.comslackhq.comtelegram.me
+telega.onewhatsapp.netslack-redir.netsignal.link	signal.mesignal.tubeton.org	tx.me	viber.comwhatsapp.ccwhatsapp.infofacebook.com	graph.orgwhatsapp.com	wl.coslack-msgs.com
+signal.art
 Υ
-MUSICakamaized.netbyspotify.com	dzcdn.netscdn.co
-snd.scspotify.designspotifycodes.com
-deezer.commetabrainz.org
-sndcdn.comsoundcloud.cloudspotifycharts.comspotifyforbrands.com
-fastly.netmusicbrainz.orgsoundcloud.comspoti.fispotify-everywhere.comspotify.comspotifycdn.netspotifyjobs.comlast.fmpscdn.cospotifycdn.com	tidal.com
-τ
-NEWSagents.mediadept.onekorrespondent.netmdza.ioovdinfo.org
-tayga.infoagentura.rumemohrc.orgnavalny.comovd.infotheins.press
-vot-tak.tvcherta.media
-gulagu.netnewtimes.runovayagazeta.ruproekt.media
-bbci.co.ukgordonua.comhrw.org	meduza.iobellingcat.comnovayagazeta.eupapersupport.rusemnasem.orgsvoboda.orggolosameriki.comkavkaz-uzel.eu	tvrain.ru	tvrain.tv
-zona.mediaechofm.onlineovdinfo.legal
-fastly.netholod.mediaistories.mediaradiosvoboda.org	bbc.co.ukeuronews.com	ill.in.uaverstka.mediaprostovpn.orgbbc.com	doxa.team	ej.rumediazona.camoscowtimes.ru
-dw.commemopzk.orgcolta.ru	krymr.compaperpaper.rupolit.rut-s.news	unian.netcurrenttime.tvehorussia.comkasparov.ru	theins.ruexler.ruimportant-stories.compaperagency.teamthetruestory.newsmemorialcenter.orgthe-village.ru
-±
-PORNwstracker.onlinexnxx-ru.com	xv-ru.com	plab.sitepornhub.comreddxxx.com
-strpst.comxnxx.comxvideos-cdn.com
-rule34.xxxbeeg.comexternulls.com
-f95zone.to
-phncdn.comxhamsterlive.com	xhcdn.comxnxx-cdn.comhqporner.compornolab.netxhamster.comxvideos.com	kemono.cr
-rdtcdn.comredgifs.comredtube.com
-D
-SHOP
-babook.orgralphlauren.euubnt.com
-ui.com
-Π
-SOCIALStwitter.comsnap-dev.netsnapkit.com	tfbnw.nettiktokcdn-in.comfacebook.comisnssdk.com
-pstatp.comru-board.com
-sc-cdn.net	sc-gw.com
-tiktok.com
-tiktokv.eu	quora.com
-sc-jpl.com
-akamai.netbytetcdn.com	ig.meinstagram.com
-meetme.comsnapmaps.comsc-corp.netipstatp.commeetmecdna.comsnap.com
-tiktokw.euworldfcdn2.comfacebook.net
+MUSIC	dzcdn.net
+fastly.netmetabrainz.orgmusicbrainz.orgpscdn.coscdn.cosoundcloud.com
+snd.scspotify.comspotifycdn.netspotifycodes.comlast.fmspoti.fispotifycdn.comspotifyforbrands.com	tidal.comakamaized.netbyspotify.com
+sndcdn.comsoundcloud.cloudspotify-everywhere.comspotify.designspotifycharts.comspotifyjobs.com
+deezer.com
+ÿ
+NEWSmediazona.caovdinfo.orgthe-village.rutheins.presscurrenttime.tvimportant-stories.comsemnasem.org	tvrain.tv	bbc.co.ukexler.ruistories.mediamemohrc.orgmoscowtimes.rupaperagency.teamt-s.news	theins.rueuronews.comgordonua.compaperpaper.rupolit.ruthetruestory.newsagentura.rumdza.iogolosameriki.com
+gulagu.net	ill.in.uanavalny.comnovayagazeta.rusvoboda.org	tvrain.ru
+zona.mediahrw.orgkorrespondent.netcolta.rumemopzk.orgovd.infoproekt.mediadept.one
+dw.comehorussia.com	ej.rumemorialcenter.orgovdinfo.legal
+vot-tak.tv	\.ua$agents.mediabbc.com	doxa.teamholod.mediakavkaz-uzel.eunovayagazeta.eu
+tayga.info
+bbci.co.ukbellingcat.comechofm.onlinekasparov.rucherta.media
+fastly.net	meduza.ionewtimes.ru	unian.netverstka.mediapapersupport.ru	krymr.comprostovpn.orgradiosvoboda.org
+Ι
+PORNreddxxx.com
+strpst.comxhamster.comxnxx.com	plab.sitewstracker.onlineredtube.combeeg.comhqporner.comredgifs.com	xhcdn.comxnxx-ru.comxvideos-cdn.comxvideos.comexternulls.com
+f95zone.to	kemono.cr
+rule34.xxxxhamsterlive.comxnxx-cdn.com	xv-ru.comnoodlemagazine.com
+phncdn.compornhub.compornolab.net
+rdtcdn.com
+»
+SOCIALSsnapmap.comcwer.ws
+fb.comgethornet.com	ig.meinstagram.compatreonusercontent.comsc-prod.netmeetmecdna.compatreon.comadsbynimbus.comfacebook.com	fb.me	fbcdn.netsnapkit.comcdninstagram.comfacebook.com.esfacebook.net	fbsbx.cominsidehornet.com	licdn.com
+sc-cdn.netsnapmap.orgfacebook.frhornet-live.com
+hornet.comsc-corp.net	sc-gw.comsnap.comsnapads.comsnapchat.com
 google.com
-hornet.com	licdn.comquoracdn.netrocket-cdn.comsgsnssdk.comsnapmap.comatomile.comcdninstagram.comsnapchat.comt.cotiktokcdn-us.comworldfcdn.combsky.socialadsbynimbus.comcwer.ws	fbcdn.comgethornet.comtiktokcdn-eu.comttlivecdn.comtweetdeck.combsky.app4pda.to	fb.mepatreonusercontent.comtiktokglobalshop.comtlivecdn.comttwstatic.comtiktokv.comttoversea.netttoverseaus.netsnapads.comthefacebook.comaccount-tiktok.com
-musical.lypatreon.comtiktokcdn.com	twimg.comsc-prod.net
-addlive.iobyteoversea.combyteoversea.net	fbcdn.netibytedtos.comibyteimg.comtiktokd.org	fbsbx.comhornet-live.comsc-static.netsnapmap.orgakamaized.netfacebook.com.esfacebook.fr
-fb.cominsidehornet.com
-muscdn.combyteimg.comfacebook.com.vnfeelinsonice.com	x.combsky.networklinkedin.commusemuse.cn
-±
-TOOLSfastpic.org10minutemail.commake.com
-medium.comstartpage.nlstartmail.euanydesk.comchilipiper.com
-garmin.comstartpage.infoyootheme.com	sentry.iowdfiles.com
-mega.co.nzstartpage.org
-ixquick.deamazonaws.combasecamp.com
-fastpic.rutrainingpeaks.comwikidot.com	figma.comnotionusercontent.comonetrust.comenvatousercontent.comixquick.orgmiro.comnaukimg.comautodesk360.com
-9proxy.comautodesk.ae	whoop.comstartpage.itbackblazeb2.comfmhy.lolfatsecret.com
-aida64.comautodesk.comfmhy.netsentry-cdn.commega.nzstartpage.eucapcutstatic.commyheritage.eebasecampapi.comnotion-static.comstartpage.netbestchange.netsankakucomplex.comtutanota.com
-zapier.comcodecanyon.netthemeforest.netstartpage.castartmail.com
-notion.devnotionup.comnotion-media.comzendesk.comopenwrt.org
-ftscrt.commyheritage.comnotion.site
-cohere.commega.ioixquick.com
-ixquick.nldemand.supplyqualtrics.com
-ixquick.eucapcutapi.usautodesk.netstartpage.esautodesk.eu
-capcut.comclickup.com
-naukri.com	notion.sospeedtest.netstartpage.frixquick.netbestchange.ru
-notion.comstartpage.comautodesk.beprotonmail.comproxyline.netstartpage.co.ukixquick.co.uk37signals.comautocad.com	proton.me	linktr.ee
-strava.comaidungeon.comstartpage.deixquick.info
-beeble.comhellonotion.comnotepad-plus-plus.orgpubnubapi.com
-sentry.devzapier-deployment.com
-ixquick.frcapcutapi.comsplunkcloud.com
-prismic.io
-proxy6.netcapcutcdn-us.comtuta.comenvato-static.comgetsentry.netmirostatic.com	notion.aiweb-platform.io
-β
-TORRENTthepiratebay.org
-torrent.bytorrindex.net	rutor.org1337x.to
-nnmclub.torutracker.netwstracker.onlinebooktracker.work
-kinozal.menewstudio.tv	rutrk.orgt-ru.org
-ysagin.top
-eu.orgfilmitorrent.net
-freetp.orgnnmstatic.winrustorka.comrutor.isrutracker.ccrutracker.orgbooktracker.org
-rutor.inforutracker.rurutracker.wiki
-stealth.si
-²
-VIDEOnetflixdnstest6.comnetflixdnstest9.com
-nflxso.net	cdn32.lol	filmix.fmvoidnetwork.cloudzet-flix.onlinelostfilm.tvnetflixinvestor.comtraffmovie.comvoidboost.onezetimage.net	11cdn.orgcdntogo.net
-hdrezka.cmkinovod.pro
-kinozal.tvlostfilm.winnetflixdnstest10.comrezkify.comthemoviedb.orgtmdb.orgvoidboost.ccnetflix.netnflximg.netseasonvar.ruvoidboost.comzetflix.appaf-stream.com
-kino.watchlostfilm.runnetflixtechblog.comnflxsearch.netrezka.myserv01001.xyzzetflix-online.skinkinobase.orgnetflix.com.aunetflixdnstest1.comnetflixstudios.comfast.comonetrust.combigsv.rukinovod.netstrem.iostremio.com
-hdrezka.lakino.pubnetflixdnstest5.comnetflixdnstest7.comvoidboost.inaf-play.comdaramalive.life
-hdrezka.ackinozal.gurunflxext.comnflximg.comfemeretes.org
-filmix.biznetflixdnstest3.com
-kinozal.me
-netflix.canetflixdnstest2.comnetflixdnstest4.comrezka.agstremio.onezeflix.onlinedoramy.clubnetflixdnstest8.comnflxvideo.netstatichdrezka.acstremio.netzetflix-online.lolantifriz.tvnetflix.com
-hdrezka.aglostfilm.download
-υµ
-GOOGLEgerritcodereview.comkeyhole.compagespeedmobilizer.comstxmosquitoproject.orgarabicgoogle.com	cc-dt.comcrashlytics.comgoogleme.comphilipdryan.comeperfumez.com	expire.wsgooglecompute.orggooglemaps.comepisodic.comgoogle.co.ukgooglegoods.combook300.comggoogle.comblogspot.com.mtblogspot.itfloonet.googpolymerproject.orgsupport-reverse-smileys.comxn--yvonneschrder-rmb.comenexpress.appgoogleapps.comgooglebox.orggooglelecture.comhaplorrhini.comanswersgoogle.com
-elgoog.comggooglers.netgoogle.co.lsmobileview.pageq8planet.comridepenguin.comgooglesucks.netcodespot.comdeps.devdoubleclick-cn.netgoogle.com.ph	google.jo	google.kggooglemotherfucker.comjibemobile.comaltos.usblogspot.com.arblogspot.twbumptop.comdevsitetest.howgoogle.co.bwgooglecalendar.netgooglestuff.comgoogleventures.com
-oauthz.comprojectbaseline.comv8project.org	google.bf	google.kz	google.mghabsplanet.comtongwen.netadwordsselect.orgblogger.comblogspot.liglobaledu.org
-gmmgjd.orggoogle.com.ua	google.grsaturngoogle.comgo-lang.orgstxmosquitoproject.comverilystudywatch.comwebmproject.orgblogspot.co.nz
-elgoog.orggooglebuy.comigoogle.netrun.appwwwadwords-select.comblogspot.grgoogleapis.cngooglegear.net	nncc.info	google.bggotgoogle.comprivacysandbox.comblogspot.uggoogleimages.comgoogleoptimize-cn.comgoogletagservices.comcampuslondon.comchinagoogle.comgooglebrowserbutton.comonefifteen.nettelageo.comuranusgoogle.comusvimosquitoproject.comgoogle.com.au	google.smgstatic-cn.comverilylifesciences.comgoogle.com.eggoogleaccess.comgooglejournals.com
-gv.comgvt2-cn.comkarsfenlisesi.comsavethedate.foounfiltered.newsgoogle.com.nigooglewifi.orgreturnyoutubedislikeapi.com
-verily.com	ytimg.com
-admeld.comgoogledomains.comigoogle.com
-wallet.com265.comblogspot.fiblogspot.rs	google.eechromecast.comfroogel.com	google.tkgooglemail.bizlike.com	orkut.bizapp-measurement-cn.com
-apture.com	blink.orggoogle-compute.com	google.vcigoogle.orgkeytransparency.orgyoutubegaming.comgoogle.com.trgoogleadsense.comgooglereviews.comjamesallen.orgmeet.newgogle.de	google.gagooglebuy.infoverilystudyhub.comgoogleblog.net
-kaltix.orgabc.xyzgoogle.co.idgoogle.com.pe	google.gemy-dejanews.com
-urchin.com	google.cg	google.ne	google.nrgoogleblog.orggooglelocal.orglorcanmurray.comaveritablebevy.comcrr.comgooglesucks.comgooglevideo.bizwappdapag.comwherewas.com	g.dev
-goo.glgoogle-syndication.comgooglesimplex.com
-ogogle.comsellwood.netallevil.orgblogspot.mrgkecnapps.cn
-com.lcdelsolpm.net	dmarc.netfloralartbyamy.comgooglebox.netgvt3.comsignacon.netsmartprogrammer.netgooglecert.netgroupsgoogle.compolymer-project.orgthecleversense.comxn--gogl-1nd42e.comanswergoogle.combumptunes.comgoogle.com.gtcrotales.comgoogle.com.khgooglereader.orgyoutube.comchromeos.devgmmgjdwap.com	google.cagoogle.co.zw	google.dk	google.rogoogleplex.comgoogleshoppinglist.comblogspot.iegoogle.venturesgooglecommerce.comgooglesidebar.org	kaggle.io
-sheets.new	deps.info	gmail.comgoogle.co.hu	google.rsgoogle4mp3.comgooglewishlist.com	x.companyadwordselect.comblogspot.krdejanews.comgooglearchive.comjaninaordmann.com	orcit.comrenquan.orgkeyholecorp.netthinkquarterly.comadwordsselect.netdejadiscussions.com	google.ccgooglebutton.org
-kaltix.netutlemming.orgdocs.newgoogle.com.twgoogleanalyticas.comgvt2.comverilystudywatch.orgblogspot.amblogspot.is	gchat.bizgoogle.com.aigoogleimagesearch.comgooglemagazines.netmainechaos.compageview.mobi
-ho.orgblogspot.bgblogspot.chblogspot.com.eeblogspot.com.uy	google.cl	google.vggoogleadservices.comblogspot.com.brgoogle.com.sagooglelabs.infogoogleprint.ussumitbudhiraja.comtalageo.comblogspot.nlgoogle.co.vegoogle.com.bogooglenews.orggooglestore.comhindiweb.comseedandsaplings.comwaze.comblogspot.bablogspot.com.cogooglegear.comgooglesearch.netteam7365.comwhatbrowser.org
-elgoog.net
-g00gle.com	google.bygoogle.com.mxgooglebot.comblogspot.hrblogspot.sidestinationurl.comearthender.comgooglepapers.orggooglesponsoredlinks.compicasaweb.orgwwwpiccassa.netblogspot.jp
-golang.orggoogle-answers.com	google.kirapidrefocus.comgoogle.co.crgoogleoptimize.com	txvia.comvelostrata.com
-guugle.comblogspot.co.ukfastlane.toolsgoogledanmark.comwomenwill.mxzukunftswerkstatt.deearthgoogle.commarkfong.com
-saynow.comwwwadwordsselect.comgsrc.io	admob.comappliedsemantics.comfroogol.comgooglecompute.comgoogleprint.biztimeoffrequests.comblogspot.bebumptop.org	google.ht	google.mugooglereader.com	google.lumy-deja.netgstatic.comaskgoogle.comblogspot.co.za	google.cogoogle.co.tz	google.md	google.no
-seeabc.comgvt1-cn.comblogspot.com.trcashexperiment.com
-com.bzgoogleadvancedsearch.comgoogledoodle.orggooglelocal.netkeytransparency.comquickoffice.comgoogle.com.cytensorflow.orggoogle.berlin	google.mnthecarbonneaus.net	yt.beadwords.combdn.devgoogle.co.zagooglesidebar.nettestgmacrfc.comblogspot.com.aublogspot.czblogspot.ptearthrender.netgoogle.com.vngoogleanalytics.comblogspot.skbluestacks.com	google.aepittpatt.comtalkcentral.org
-xvid-x.orgdejanews.org	google.am	google.bs
-v8.devwebappfieldguide.comgooglesverige.comgstaticcnapps.cnconscrypt.orggoogle.co.ma
-google.dev	google.megooglepage.orgsergeybrin.netgoogleblows.orggoogleinstantmessenger.comgooglesearch.comgoogleshopping.comthreadit.appappbridge.itflutterapp.com	google.lablogspot.qagoogle.com.npautodraw.combaselinestudy.orgblogspot.co.idchromebook.com
-com.ginwiz.biztvsearch.comwapgmmgjd.comcloudfunctions.netdartlang.orgearthviewer.org
-golang.netmypicasa.compicasasoftware.comwidevine.comxplr.coxn--yvonne-schrder-5pb.comclinilab.netgoogle.com.gh	google.mwgooglebox.comgooglecapital.comgooglequiz.com	orkut.org
-pixate.comblogspot.bjgooglelabs.netgooglequiz.netgooglezip.netwomenwill.id
-x.teamgoogleit.orggooglephotos.com	page.linkpicasaweb.net
-chrome.comlanternal.com	google.cn	google.cvgoogletv.netlegalretrievals.google	tfhub.devoneworldmanystories.comrecaptcha.netwwwgoogleoogle.comgooglemovie.infowwapgmmgjd.comwwwpiccassa.comblogspot.co.ilblogspot.com.eg	google.skgoogleblog.infogridaware.appwwwgooglesyndication.com
-api.aideepmind.comgmodule.com	akwan.comblogspot.co.keblogspot.ltduck.come-perfumez.comgoogle-access.net"googleacquisitionmigration.comissamghanwi.comandroid.comblogspot.dk
-golang.com!googletraveladservices-cn.comkedrowski.comlifescapeinc.com	qcpp1.netwithyoutube.com
-com.google	google.ms	google.scgoogledesktop.comgooglesidebar.comgoogle-computing.com	google.be	google.tmgoogleprint.compki.googadwords.net
-gdrive.com	google.togoogleanswer.comgoogleearth.netgooglemail.orgstudywatchbyverily.orgblogspot.mkdejastinks.comblogspot.cf	google.acgooglelibrary.comgoogleplex.orggoogletagmanager.comkazimierczuk.netdartsearch.netadsense.comblogspot.com.esbumpshare.com	google.ltgoogledirectory.netchromium.orggoogle-analytics.comgooglepapers.netgoogleprint.orgporngoogle.comdejatracker.comfroogle.comgoogleworld.orgnotebooklm.googlebaselinestudy.comdejastinks.netgooglapis.com	google.tlm4cs.netxn--ggle-55da.comadvertisercommunity.comkaggleusercontent.companoramio.comgoogleearth.org
-picnik.combon-vivant.netgoogle.co.thgoogleoogle.netgoogle.co.kegoogle.com.mtgoogleporn.comyourmailhost.net
-apigee.comblogspot.rocloudrobotics.comearthviewer.comgooglelibrary.infogoogletoolbar.comgooogle.comusvimosquito.com	1e100.netgigagoogle.orggoogle.com.jmgooglelibrary.netgooglewifi.netadsense.netdejanews.netgoogle-inc.comarea120.comgooglewireless.infosynergyse.comurching.com3576.net	google.ba
-mydeja.net&"semanticlocation-pa-googleapis.combandpage.com
-bumptop.cafirehunt.com
-google.catgoogle.com.lbgoogle.com.pkgooglemail.comgooglewireless.orggooglecompute.netgoogletalk.info
-gppglr.comguyindia.comjupitergoogle.comlocalhost.comqiao-cn.com7sou.comfirebase.com	google.tngooglebutton.netgoogleshopping.orgon.herescreenwisetrendspanel.comanswers-google.comglobalgamers-center.netadwords-select.com	google.gg	google.pngoogleadapis.comgooglefiber.comgooglelibrary.org0emm.com
-com.tj
-goog1e.comgoogle.com.sbgooglearchives.comjanina-ordmann.comgooglegalactic.comgoogleratings.comblogspot.cvearthviewer.netgoogle-desktop.comgoogle-reader.netgoogle.com.etgoogle.com.ompostini.comuseplannr.comgoogleimageads.comgoogleshopping.netmarsgoogle.commygoogle.netsobacka.comwwwgooglecom.comdialogflow.comchroniclesec.comgoogle.com.uygooglefiber.netregistry.googlegooglepapers.info	orcut.com	xjpop.comxn--gogl-0nd52e.com
-com.aggoogledoodle.netgooglemagazines.infowwwpicassa.net
-adwords.be
-asp-cc.comdeja-discussions.comgateway.dev
-gewgle.com	google.jegooglebuy.netgbrowser.comgoogle.com.pl	google.rw	google.ttgoogleflights-cn.netgooglesatellite.infokeyholecorp.orgghut.orggooglesyndication-cn.commeasuremap.net
-tampe.info
-google.netmy-google.orggetbumptop.compxcc.comsumutpos.comgoogle.co.ingooglesatellite.comimpermium.com	coova.comgoogle.info	google.plnumgoogle.comyoutube-nocookie.comopensourceinsights.devwwwpicasa.comget.new	google.asgoogleflights.netiamremarkable.orgvenusgoogle.comadwordsexpress.comgooglemastercard.comgoogleseek.comnomulus.foo	orkut.comglobalgamerscenter.netwwwpiccasa.comdigitalassetlinks.org	google.cfgooglefoundation.netgoogleguy.com	95539.combazel.buildbeatthatquote.comdomains.googlegenerativeai.googlegigagoogle.netgooglelyrics.comgooglemagazines.comcrossmediapanel.comdart.devhowtogetmo.co.ukloizzos.commy-google.comschemer.comwwwpicassa.comfirebase.iogoogle.com.cogooglecache.comgvt6.com	gmale.comgoogleapis.comgoogletraveladservices.comconversionuniversity.comgcalendar.comget.rsvpsergeybrin.orgtxcloud.netadgoogle.net
-gmmgjd.netgooglesms.org	oingo.comblogspot.com.bygigagoogle.comgoogleapis-cn.com	google.dz
-gppgle.comthedinnerpartynetwork.comzipdash.comblogspot.comfourth-party.netidx.devopenweave.iodebugproject.comgoogle.com.bh	google.frgooglemembers.comdejasucks.netget.pagegonglchuangl.netblogspot.cl	21150.comblogspot.hkgoogle.co.mz	google.iqgooglegroups.comfuchsia.devgoogle-stuff.comgooglebrowserbuttons.comwithgoogle.comblogspot.sgdodgeball.comfinanceleadsonline.comgoogle.com.lymy-google.net	google.djgooglecatalogs.com
-com.pgearthender.netbigcitysmallbank.com
-com.vcgooglefinland.comquiksee.comblog.googledejadiscussion.comgooglesolarsystem.compyra.comsilverflute.netgbrowser.org	google.esgoogleanalytic.comgooglebase.comgoogleregistrar.comgooglesucks.orggtempaccount.comgoogle1.comgoogleapps-cn.comthinkwithgoogle.comcobrasearch.comgooglemovie.netgooglie.comjenniferwanderer.comxn--9trs65b.commaterial.iochronicle.securitygethealed.orggooglemail.infogoogleproxy.com
-googli.commdialog.comget.app	google.chdeja-tracker.comgoogle.com.fjgoogleaccelerator.comblogspot.ae2mdn.netdivesfl.comgooglesex.info
-latiff.bizgoogleblog.bizgoogleit.nettimeoffrequest.comweb.app
-foofle.comgooglebay.comkeytransparency.fooe17.orgearthrender.comglobalgames-center.net	google.snblogspot.noblogspot.rugongyichuangyi.net	google.segoogleearth.comgooglequiz.orgblogspot.hu
-com.ch
-fitbit.com	ggpht.com	google.dm	google.stgoogleweblight.in
-guugle.orgampproject.orggo-lang.com	google.srgooglenews.netnear.byurchinstats.comwwwgoogle.com certificate-transparency.orggooglereader.infogooglesms.net
-minzhu.orgstcroixmosquito.comgooglemovie.orggoogleoogle.orggooglevideo.comtriple-sss.com
-dbanks.orggoogle-answer.commoodstocks.commygoogle.org
-com.sl	coova.org	google.ru
-blogger.eu	google.fmgoogle.com.my	google.nugooglemagazines.orggoogle.com.dogooglejobs.comgooglemovies.info
-ziqing.net	google.iskangkang.bizneptunegoogle.comgoogle.com.hkgooglecom.comgooglewireless.netadsenseformobileapps.comfourthparty.orgg.co
-google.bizgoogle.com.bdgoogleclips.commeasuremap.orggooglecomputers.compicasaweb.complutogoogle.comsketchup.comstxmosquito.comanswer-google.com	google.hrgooglesatellite.orgmydejanews.comnew.dayopensourceinsight.devdeja.comfeedburner.com	google.hn	google.lv
-j2objc.orgozhorde.comrecaptcha-cn.nettimphanmem.comfirebaseapp.comfourth-party.comget.howconscrypt.combrocaproject.comfrooogle.comgoogle.com.bn
-revolv.comwwwwgoogle.com	co.vigoogle.com.ar	google.itgooglemicrofilm.orggooglepapers.comgoogleprint.info
-gstatic.cnblogspot.sndeja.netgoogle3.comgooglebuy.orgnon-org.netcloudproxy.appgoogleadsserving.cn
-gsuite.comadmob-cn.comdartpad.dev	google.tdgoogleplay.comgooglewifi.infomobilegoogle.info	qatp1.net
-com.na	googl.comgooglemusic.comjinjilake.netbumptop.netgipscorp.comgoogleblows.netstudywatchbyverily.comgoogletagmanager-cn.comgvt9.compageadgooglesyndication.com
-webrtc.orggooglemicrofilm.netappbridge.ca
-gewgol.comgoogle.co.ug	google.ioblogspot.aldoubleclick.comgooglecompare.co.ukweb.devwritely.comgooglesms.infoblogspot.vn
-com.cagoogle.co.ckgoogle.com.pygoogleearth.infomercurygoogle.compartylikeits1986.organgulardart.org	googel.deonefifteen.orgrichardsbrain.comsergeybrin.comgoogletalk.netorbitera.comblogspot.my	gogle.comgooglefoundation.comxn--9kr7l.comblogspot.com.ng	co.ao	google.cz	google.ie
-goolge.com
-gtalkr.com	orkat.com
-picasa.net
-com.nf	google.cdgoogle.com.kwquestvisual.com
-simpel.orgsyncraconstruction.comweltweitwachsen.deg.cngooglemovies.orgnest.com
-com.mm	debug.comfirebaseio.comggooglers.org	google.bttongwen.organdroidify.comcharlestonroadregistry.com
-fflick.comgoogle-access.comgvt5.comwebservicehost.comwomenwill.inyoutubeeducation.comgg-center.net	google.usgooglegear.orggooglesex.comblogspot.mx	google.mlgoogleads-cn.commadewithcode.com	google.vugooglearth.comgooglecnapps.cngooglesource.com
-adwords.nlflutter.devget.dev	google.nlgoogleplus.comon2.comblogspot.com.cygoogle-analytics-cn.comgoogle.co.il
-google.comgooglebuyers.comgoogledrive.com	google.wsgooglemicrofilm.infogooglepagecreator.comgooglesms.bizmygoogle.comsnapseed.comthinkquarterly.co.ukappspot.com	apsem.com	google.degooglebucks.comgoogledigital.netgooglemail.usgooglevads-cn.com
-kaggle.com
-466453.comadwords.org
-gogole.comgoogle-reader.compiccasa.netsmartprogrammer.comstxmosquitoproject.net2mdn-cn.netblogspot.degoogle.co.uzgooglenestcommunity.compub.devtiltbrush.comwapgoogle.com
-com.cugooglenum.comgoogletagservices-cn.comgoogletv.orggvt7.comtoolbargoogle.comxn--ngstr-lra8j.com	google.azinfrareddesigns.comjennifer-wanderer.comgoogle.co.nz	google.sigoogledigital.orggoogleoogle.comadvertiserscommunity.comdataliberation.org	google.ad	coova.netgchat.us
-google.orggoogleadult.comgooglebuttons.comsolveforx.com
-com.pr
-googel.comgvt1.comadsensecustomsearchads.comapp-measurement.combakuhatsu.net	gngjd.com	google.cmgoogleit.comxn--flw351e.comxzcz.com38389438.comgmodules.com	google.li
-picasa.comthegooglestore.com	whats.newgoogle.co.zmgooglemaps.orggooglemini.com.cn	google.mk	google.ptgooglejobs.nethowtobuyaweddingring.comlrgx.com	waymo.com	google.gl	google.mvgoogledoodle.comgoogle.com.pa	google.ps	google.shopenthread.iogooglemember.commeasuremap.com
-orkut.info
-g.pagegoogleanswers.commargin15.comblogspot.pegoogleblog.comgoogledigital.info	google.gfgooglesyndication.comfrooglegoogle.com	google.gmgoogle2.comgooglesatellite.netgoogletv.comrequesttimeoff.com
-tapata.netgooglebox.bizngoogle.comfastlane.cigo-lang.net
-go.devgoogle.co.jpveritablebevy.comwebpkgcache.comyoutu.begoogle-reader.info	google.gp	google.soitasoftware.comblogspot.ingoogle.com.sg	google.imgooglee.com
-googlr.compublishproxy.com	godoc.orggoogle.com.brgooglescholar.comhdrplusdata.org	1ucrs.comcloudburstresearch.com	g-tun.com	google.lkgooglemovies.netcatalogsgoogle.comblogspot.co.atdoubleclick.cn
-gcr.io	google.cigvt0.comhwgo.comwomenwill.comblogspot.luwomenwill.com.br
-brotli.orggoogle.com.qa	google.gygooglearabic.com
-kaggle.netmobilegoogle.netscreenwisetrends.comarabgoogle.comdontswitch.com
-googil.comgooglefoundation.orggooglelabs.orgiam.soyfourth-party.orgfourthparty.netgooglecatalog.comgoogledirectory.compaxlicense.orgadwordsexample.comadwordsselect.comgbrowser.netgooglemicrofilm.comgooglereader.netprojectara.com
-stadia.devatlantis9.orggoogleblows.comgoogleusercontent.com
-kaltix.comblogspot.tdmobilegoogle.orgnamingsolutions.comwwwpiccasa.net	cs4hs.comdeepmind.google	google.hublogblog.comblogspot.frblogspot.mdearthstream.com	google.algoogleprint.netgoogle.com.nggooglebutton.comgooglecomputing.comgooglevillage.comcanalportugal.infodartsearch-cn.netfridata.net	google.bigooglebox.infogooglecode.comkeyholecorp.comblogspot.regoogle.co.krgoogle.com.ec	google.tgkarsanadolulisesi.comkimphotosoftware.comstcroixmosquitoproject.comadwords-community.commfg-inspector.com
-slides.newblogspot.cablogspot.se	co.pn	google.figoogleads.comhtml5rocks.com
-appsem.comdoubleclick.netgoogleadservices-cn.comgooglesms.ushey.boo	qpdp1.netoasisfeng.com
-com.af	google.bjgoogledirectory.orgmy-deja.comcookiechoices.orgappbridge.iogoogle-reader.org	google.atgoogle.com.svgoogletalk.org
-Υ
-YOUTUBE
-youtube.hk
-youtube.myyoutube.comyoutube.com.auyoutube.com.azyoutube.com.ve
-youtube.siyoutubemobilesupport.com
-youtube.es
-youtube.az
-youtube.hu
-youtube.iq
-youtube.ma
-youtube.ru
-youtube.snggpht.cnyoutube.catyoutube.co.idyoutube.com.py
-youtube.fi
-youtube.ly
-youtube.ua	ytimg.com
-google.com
-youtube.beyoutube.co.atyoutube.com.ni
-youtube.in
-youtube.mdyoutubego.com
-youtube.bg
-youtube.meyoutube.co.veyoutube.com.hnyoutube.com.phyoutube.com.pt
-youtube.nlyoutube.soy
-youtube.aeyoutube.com.ua
-youtube.peyoutube.com.pa
-youtube.ni
-youtube.pl&"r2---sn--n5pbvoj5caxu8-nboz.googlereturnyoutubedislikeapi.comyoutube.com.eeyoutube.com.gtyoutube.com.my
-youtube.cz
-youtube.pa
-youtube.skgvt1.comyoutube.com.gr
-youtube.kz
-youtube.lv
-youtube.ng
-youtube.rs
-youtube.vnyoutube.com.gh
-youtube.is
-youtube.kryoutube.com.esyoutube.com.kwyoutube.com.tw
-youtube.cr
-youtube.lk
-youtube.ugyoutubego.idgooglevideo.comyoutube.com.coyoutube.com.lbyoutube.com.peyoutube.com.tryoutubego.com.bryoutube.co.kryoutube.co.mayoutube.com.sv
-youtube.mn
-youtube.bh
-youtube.lu
-youtube.fryoutube.com.hkyoutube.com.sg
-youtube.de
-youtube.uyyoutubegaming.comyoutubekids.com
-youtube.by
-youtube.ca	ggpht.comyoutube-nocookie.comyoutube.com.egyoutube.com.mtyoutube.com.tnyoutubego.co.idwithyoutube.com
-youtube.bayoutube.co.aeyoutube.com.ecyoutubeeducation.comgoogleapis.comyoutube.co.ilyoutube.co.in
-youtube.la
-youtube.phyoutu.beyoutube.com.bdyoutube.com.lvyoutube.co.keyoutube.com.bryoutube.com.mk
-youtube.sv
-youtube.cl
-youtube.ge
-youtube.it
-youtube.mx
-youtube.pt
-youtube.sayoutube.com.aryoutube.com.pk
-youtube.jo
-youtube.royoutube.co.ukyoutube.com.bhyoutube.com.doyoutube.com.jo
-youtube.tnyoutubego.co.inrevanced.appyoutube.co.nzyoutube.co.zwyoutube.com.mx
-youtube.ie
-youtube.se	yt.be!r3---sn--h557snl6.googlevideo
-youtube.amyoutube.com.omyoutube.com.qa
-youtube.jp
-youtube.tvyoutubefanfest.com
-youtube.at
-youtube.coyoutube.co.thyoutube.co.zayoutube.com.lyyoutube.com.ng
-youtube.ee
-youtube.gryoutube.co.cryoutube.co.ugyoutube.com.uy
-youtube.mk
-youtube.pryoutubego.in
-youtube.gtgstatic.com
-youtube.alyoutube.co.huyoutube.com.boyoutube.com.by
-youtube.no
-youtube.pk
-youtube.boyoutube.com.hryoutube.com.ro
-youtube.hr
-youtube.qayoutube.co.tz
-youtube.lt
-youtube.sg
-youtube.dkgoogleusercontent.com
-youtube.chyoutube.co.jpyoutube.com.jmyoutube.com.sa
+sc-jpl.comsc-static.netsnap-dev.net	tfbnw.net	fbcdn.comfeelinsonice.com
+meetme.com	quora.comsnapmaps.comthefacebook.com
+addlive.iofacebook.com.vnlinkedin.comquoracdn.netru-board.com
+
+4PDA4pda.to
 —
-TIKTOKaccount-tiktok.combyteoversea.nettiktokcdn-eu.comtiktokd.org
-tiktokv.euakamaized.netipstatp.com
-tiktokw.euttoverseaus.networldfcdn.com
+TIKTOKbyteoversea.comttoverseaus.netttwstatic.comworldfcdn2.combyteimg.comtiktokglobalshop.comtiktokv.comisnssdk.commusemuse.cn
+tiktok.comtiktokcdn-in.comttoversea.net
+tiktokv.euatomile.combytetcdn.com
+musical.lytiktokcdn-eu.comaccount-tiktok.comipstatp.comrocket-cdn.combyteoversea.nettiktokcdn.comtiktokd.orgtlivecdn.comttlivecdn.comibytedtos.com
 muscdn.com
-pstatp.comtiktokcdn-in.comibytedtos.com
-musical.lyttlivecdn.comibyteimg.comisnssdk.commusemuse.cntiktokcdn-us.comtlivecdn.comworldfcdn2.com
-tiktok.comtiktokcdn.combyteimg.combyteoversea.combytetcdn.comrocket-cdn.comsgsnssdk.comtiktokv.comttoversea.net
-akamai.netatomile.comtiktokglobalshop.comttwstatic.com
+pstatp.comsgsnssdk.comtiktokcdn-us.comworldfcdn.com
+tiktokw.eu
+akamai.netakamaized.netibyteimg.com
+•
+TWITSKYakamaized.net	twimg.com	x.comt.cotweetdeck.comtwitter.combsky.appbsky.networkbsky.social
+¬
+REDDIT
+reddit.comredditinc.comredditmedia.comredditspace.comapp.linkredd.itredditblog.comreddithelp.comredditmail.com
+
+GITHUBopensource.guidewindows.netgithubassets.comgithubnext.comgithubstatus.comgithubuniverse.comrepo.new	gh.io	github.io
+github.newgithubcopilot.comgithubhackathon.comgithubpreview.devgithubusercontent.comdependabot.comghcr.io
+git.io	github.aigithub.blog
+github.comgithub.communitythegithubshop.comamazonaws.comatom.io
+github.devgithubapp.commyoctocat.com
+ί	
+TOOLS
+notion.devixquick.infostartmail.comnaukimg.com	notion.sonotionusercontent.comproxyline.net	sentry.iotrainingpeaks.comnotionup.com
+proxy6.netstartpage.comsentry-cdn.comtutanota.comstartpage.camiro.com	proton.me	whoop.comamazonaws.comsplunkcloud.comtuta.comixquick.comstartmail.eustartpage.de
+prismic.iowdfiles.comnotepad-plus-plus.org
+zapier.comzendesk.comspeedtest.netstartpage.net
+ixquick.eu10minutemail.comhellonotion.commirostatic.com
+naukri.com
+notion.comstartpage.nlstartpage.fr	notion.ai
+strava.comstartpage.itixquick.netbackblazeb2.combestchange.net
+beeble.com
+sentry.devixquick.org
+ixquick.nl
+ixquick.fr
+9proxy.comstartpage.orgixquick.co.ukgetsentry.netprotonmail.comstartpage.eustartpage.infostartpage.co.ukstartpage.esbestchange.rudemand.supplynotion-static.comnotion.sitewikidot.comzapier-deployment.com
+ixquick.de	linktr.eenotion-media.com
+†
+TOOLSALLamazonaws.com
+capcut.comcapcutcdn-us.commyheritage.eetrainingpeaks.commega.nzautodesk.bebasecampapi.comdemand.supply
+proxy6.net	figma.comyootheme.com
+9proxy.comfmhy.lol
+ftscrt.comprotonmail.compubnubapi.com	sentry.iosplunkcloud.comwdfiles.comautodesk360.comnotionusercontent.com
+sentry.dev	whoop.comwikidot.com
+zapier.comaidungeon.comthemeforest.netchilipiper.comfastpic.orgautodesk.eu
+notion.comnotion.sitenotionup.comcapcutapi.comfatsecret.comweb-platform.io
+garmin.commiro.comqualtrics.commega.ioautodesk.com
+beeble.commirostatic.comnotepad-plus-plus.orgnotion-media.comsentry-cdn.comspeedtest.netautodesk.netsankakucomplex.com
+strava.comtuta.com
+aida64.comautodesk.aebasecamp.com	notion.ai	proton.metutanota.com
+cohere.com
+mega.co.nzclickup.commake.com
+naukri.comonetrust.comfmhy.netmyheritage.comnotion-static.com
+notion.devenvatousercontent.comcapcutstatic.com37signals.combestchange.netbestchange.rucapcutapi.us
+medium.com
+prismic.ioproxyline.net10minutemail.comhellonotion.comzendesk.comanydesk.comautocad.combackblazeb2.com
+fastpic.runaukimg.com	notion.socodecanyon.netgetsentry.net	linktr.eezapier-deployment.comenvato-static.com
+ω
+TORRENTSITESnnmstatic.winrutor.isrutracker.ccrutracker.rut-ru.org
+torrent.bydeepseek.com
+eu.orgfilmitorrent.netrustorka.comthepiratebay.orgtorrindex.netwstracker.online
+freetp.org
+rutor.info	rutor.org	rutrk.org
+ysagin.top1337x.tobooktracker.orgbooktracker.worknewstudio.tvrutracker.netrutracker.orgrutracker.wiki
+stealth.si
+kinozal.me
+nnmclub.to
+Δ
+VIDEOnetflix.com
+nflxso.netserv01001.xyzbigsv.rufemeretes.org
+hdrezka.acnetflixdnstest4.comvoidboost.onezeflix.online	cdn32.loldoramy.club
+hdrezka.cmkinovod.pro
+netflix.carezka.myvoidboost.in
+filmix.bizseasonvar.ruantifriz.tvcdntogo.netnetflix.netnetflixtechblog.comnflxvideo.netrezkify.comvoidboost.comzetflix.appnetflixdnstest2.comnetflixstudios.comstremio.comzet-flix.onlinezetimage.netlostfilm.runnetflixdnstest5.comvoidnetwork.cloudaf-stream.com
+hdrezka.agfast.com
+hdrezka.lanetflixdnstest8.comnflximg.comdaramalive.lifelostfilm.downloadnetflixdnstest9.comrezka.agkinovod.netlostfilm.tvnetflixdnstest1.comnetflixdnstest3.comtmdb.orgvoidboost.ccthemoviedb.org	11cdn.orgkino.pubnflxext.comstremio.onezetflix-online.lolzetflix-online.skinkinozal.guru
+kinozal.me
+kinozal.tvnetflixdnstest10.comstremio.nettraffmovie.comlostfilm.windeepseek.com	filmix.fm
+kino.watchnetflixdnstest7.comnflximg.netaf-play.comkinobase.orgnetflixdnstest6.comnflxsearch.netstatichdrezka.acstrem.ionetflix.com.aunetflixinvestor.comonetrust.com
+Υ
+YOUTUBEyoutube.com.tn
+youtube.hk
+youtube.lu
+youtube.my
+youtube.pryoutube.com.lbyoutube.com.mx
+youtube.dk
+youtube.ge
+youtube.jpyoutubekids.comreturnyoutubedislikeapi.comyoutube.co.thyoutube.com.lv
+youtube.de
+youtube.ee
+youtube.pk
+youtube.seyoutube.co.mayoutube.com.hn
+youtube.me
+youtube.mxwithyoutube.comyoutube.com.aryoutube.com.bhyoutube.com.sg
+youtube.es
+youtube.ly
+youtube.md
+youtube.mkyoutube.com.boyoutube.com.ro
+youtube.lk
+youtube.lv
+youtube.sn
+youtube.vnyoutubeeducation.comyoutubego.co.idrevanced.appyoutube.co.inyoutube.co.tzyoutube.co.veyoutube.com.pa
+youtube.mn
+youtube.uggvt1.com
+youtube.bayoutube.co.cryoutube.co.keyoutube.com.eeyoutubego.com	ggpht.comyoutube.com.doyoutube.com.niyoutube.com.qa
+youtube.ro
+youtube.rsyoutube.com.coyoutube.com.phyoutube.com.sayoutube.com.sv
+youtube.mayoutubego.id
+youtube.cayoutube.co.aeyoutube.com.my
+youtube.is
+youtube.kr
+youtube.phyoutubego.co.in	ytimg.comyoutu.be
+youtube.chyoutube.com.mt
+youtube.bh
+youtube.hu
+youtube.ltyoutube.com.peyoutube.com.pk
+youtube.joyoutubemobilesupport.comyoutube.co.idyoutube.co.ukyoutube.com.auyoutube.com.tr
+youtube.sv	yt.beyoutube.com.ptyoutube.com.ua
+youtube.ni
+youtube.ua&"r2---sn--n5pbvoj5caxu8-nboz.google
+youtube.amyoutube.co.zwyoutube.soy
+youtube.tvgoogleusercontent.com
+youtube.peyoutubefanfest.com
+google.comyoutube.com
+youtube.gt
+youtube.qa
+youtube.tnyoutubegaming.com
+youtube.boyoutube-nocookie.com
+youtube.atyoutube.co.ugyoutube.com.bryoutube.com.ve
+youtube.pl
+youtube.skyoutube.com.ec
+youtube.ptgoogleapis.comyoutube.com.esyoutube.com.ngyoutube.com.twyoutube.com.uy
+youtube.cr
+youtube.fr
+youtube.sa!r3---sn--h557snl6.googlevideo
+youtube.azyoutube.co.kryoutube.co.zayoutube.com.by
+youtube.ng
+youtube.ruyoutubego.inggpht.cnyoutube.co.nzyoutubego.com.brgstatic.com
+youtube.aeyoutube.com.azyoutube.com.kw
+youtube.hr
+youtube.it
+youtube.no
+youtube.siyoutube.co.huyoutube.com.ly
+youtube.cz
+youtube.kz
+youtube.pa
+youtube.sgyoutube.co.atyoutube.co.ilyoutube.com.bdyoutube.com.om
+youtube.ie
+youtube.uy
+youtube.al
+youtube.bgyoutube.com.eg
+youtube.nlgooglevideo.comyoutube.com.gtyoutube.com.py
+youtube.gr
+youtube.fi
+youtube.in
+youtube.iq
+youtube.la
+youtube.clyoutube.com.hr
+youtube.by
+youtube.be
+youtube.coyoutube.com.ghyoutube.com.hkyoutube.com.jmyoutube.com.joyoutube.com.mkyoutube.catyoutube.co.jpyoutube.com.gr
+•
+
+CLOUDFLAREcloudflareanycast.netcloudflareportal.comfoundationdns.net
+cftest5.cncloudflare-quic.com)%cloudflare-terms-of-service-abuse.comimagedelivery.netcloudflare.tvcf-china.info	cf-ns.comcloudflarecn.netcfargotunnel.comcloudflare-cn.comcloudflare-dns.comcloudflarechina.cncloudflarepreview.comcloudflaretest.comfoundationdns.orgisbgpsafeyet.com
+cf-ns.techcloudflareregistrar.comcloudflareaccess.comcftest8.comcloudflareapps.comencryptedsni.comcloudflaressl.comcloudflarestaging.com	cf-ns.netcloudflare.netcloudflareperf.comtrycloudflare.comcloudflarestream.comvideodelivery.net
+cf-ns.sitebrowser.runcloudflare-gateway.comcloudflare.dev
+r2.devargotunnel.comcloudflarebrowser.comcloudflareglobal.netcloudflarewarp.comfoundationdns.com	warp.pluscloudflareprod.comcloudflareresolve.comcloudflarestoragegw.comcloudflaresupport.comcloudflareworkers.compacloudflare.com	pages.dev
+cfl.recloudflare-esni.comcloudflare.comcloudflarechallenge.comevery1dns.netone.onecf-ipfs.comcftest7.comcloudflarepartners.comcloudflareresearch.comworkers.devcloudflarestorage.com
+cfdata.orgcloudflare-ipfs.comcloudflarebolt.comcloudflarecp.comcloudflareok.com
+cftest6.cncloudflareclient.comcloudflareinsights-cn.comcloudflareinsights.comcloudflarestatus.comcloudflare-ech.com
+¤
+AMAZON	amazon.pl	amazon.sa	amazon.sg	amazon.coamazon.co.za
+amazon.com	amazon.eg	amazon.fr	amazon.cnamazon.com.auamazon.com.bramazon.com.cnamazon.com.tr	amazon.nlcloudfront.netamazon.com.mx	amazon.de	amazon.seamazon.co.uk	amazon.iekick.comlive-video.net	amazon.in	chime.aws	amazon.caamazon.co.jp	amazon.es	amazon.itamazonaws.com
+signin.awsamazon.com.sg
+com.be	amazon.ae
+€
+ADOBEamazonaws.comcreativecloud.commyportfolio.comadobedtm.comadobesunbreak.combusinesscatalyst.com
+icloud.com
+omtrdc.netadobeoobe.com	apple.comdoubleclick.nettypekit.netwindows.netacrobat.comadobegov.comadobejanus.comadobesc.comadobess.combing.comthenounproject.comtypekit.comadobe-services.com	adobe.comadobecc.comadobegenuine.comadobetag.comdemandbase.comeveresttech.netphotoshop.comadobe-identity.comadobeccstatic.comadobelogin.comapp.linkbehance.net
+demdex.net	ftcdn.netprosite.comadbephotos.comadobecces.comcloudfront.netedgefonts.netframe.ioplatform-cs-va6-adobe.ioarkoselabs.comadobe.ioadobeexchange.comadobesensei.ioastockcdn.net	awmdm.comnr-data.net	sentry.ioadbecrsl.comadobe.lyadobeprojectm.com
+σφ
+APPLE
+beatsep.cn
+dcerpc.orgspecialbeatsbydre.us
+webdvd.orgwnygubokcqwa.inapple.esapplecenter.com.cnapplewatch.wangfaceshift-express.comicloudtrust.netmacbookair.com.cn
+man-da.netnflshopping.usbuyaple.netskyvines.infothinkdifferent.comakibantechnologies.netapplecomputer.infoapplemusic.berlinbeasbydresale.uscdn-apple.comemotient.info
+ipadpro.mxosxlionlaunchpad.comapplestore.co.hugliimpse.netretina.photography
+xserve.netapplelink.combeatsone.infoitunes7tageschlager.dejetfuelapps.comapple.eedvdstudiopro.usspruceregistration.comapple.chbandmetric.combeatsdrdre.us
+claris.comicloude.comicloudtags.netimoviegallery.comwwwresearchkit.org"12diasderegalosdeitunes.com.coapplepurchase.combookmetric.com	iphone.cmdesktopmovie.comintrinsity.comzetamap.comapplecentar.rsapplefilmmaker.comavatr.chbraeburncapital.comicloudapple.cnipod.chapple.semyappleid.infoapple.bsapple.twdarwinsource.comedgekey.netiphoneseapple.com
+itunes.orgitunesradio.com.cnapplenews.berlinicloudplayer.netiphoneimessage.comitunes12giornidiregali.com"12diasderegalosdeitunes.com.nidvdmaestro.comicloudcast.netiphonecases5.comsupportformapple.comapple.pa
+dot-mac.de
+unaio.infoapple.co.jpapple.hricloudlight.net
+ipadair.cliphonefc.comlaunchpad.wangmacbookair.net
+88388w.comapple.hnapple.studioappletv.wangcheapmonsterbeatsusa.usdiscussionschineseapple.comibooksauthor.comitunes-radio.netapple-pay.rsapplestore.com.twbeatsone.orgletsembark.commacbookpro.copublishing-survey.orgquicktimelive.comwwwapplemusic.comapple-itunes.cnmr-apple.com.twpublishing-research.orgapple.co.huapplecarbon.comapplepay.rsavateers.combeatsepheadphones.comemotientsystems.bizmacosforge.orgpowerbook.eu	apple.comapple.thappstoreapple.cncityaugmentedreality.comipodtouchgamecenter.netitunes12joursdecadeaux.com	jp738.commach-os.netapplepodcasts.comitunesu.net
+luxvue.netresearchkit.bizshopdifferent.infotouchid.org
+codeml.orgiphoneclaro.com.brnechwuqneijj.comquatrowireless.comusa-onlinestore.uswwwitunes.comappleexclusive.comappleimac.comappletv.com
+beats1.comemotienttechnologie.comosx.infoshopdifferent.net
+coreml.netdarwinsourcecode.comdatoinc.orglearnsprout.orgdrdresolo.us
+hopstop.tviapplenet.neticloudnet.netluxvuetechnology.netmacosxlion.comapple.clapple.com.jmapplemagictrackpad.com
+eworld.comiclouders.netipod.cmmacbookair.cnairsupportapp.comapple-9.comitunesiradio.commyapple.comapple-wallet.netappstore.hk
+appule.comattackertestwebkit.orgdatonuvo.comilife.euimages-catch.compolorrose.netbeatsbydre-sales.uscollectfaces.comvitor-beats.usappletv.infoicloudsocial.netmacbookair.kr	unaio.netapple.com.mybeatsone.comappleone.blogapplewatch.hkgliimpse.infoiphone5casescovers.commonsterbeatsusa.uspowerbeats2wireless.comakeeban.netamdknmotredqcq.netapple.com.grapple.com.plapplemusic.com.auappleone.comfilemaker.ruinsidear2017.com
+applde.combeatsbydre.combeatsbydresales.uscalendar-server.netiphonexs.tv	iphoto.nospektral.cctheapplestore.org	icloud.pticloudmashup.net
+iphone.orgmonsterbeat.usmonsterbeatsale.ustommyroe.info1to1computing.com.au5lineml.comapplemusic.hamburgemotientnetworks.comicloudmovie.netiphone-8.com.cnmusicmetric.netoverapple.comappletv4.cncalendarserver.orgfoundationdb.comitunbes.com	itunes.siwwwicloud.comappleone.communityappleone.tech	appsto.redownloadsforipod.comicloudbrowser.netmonsterbeatsoutlet.usnewbeatsbydre2013.usverizonwireless.comapplestore.com.hrappleipodsettlement.comapplstore.themotionuniversity.net	icloud.iear-browser.orgbeatsoneradio.infobestbeatsheadphones.usdatasciencesummit.netiphoneacessorios.com.briutunes.comapplecomputers.netapplestore.bgpullstring.nettvmetric.comapplehelp.netappleone.spaceapplestore.com.eg
+dotmac.com
+emac.co.iniphonese.tvmacpazar.comretina.cameraappleiphone.net	catch.com	imovie.euipadaustralia.comiphone.com.gripod.pkipodprices.comtouchid.wangaugmentedutopia.comapple-expo.netapplecard.appleappstore.com.brbeats4monster.uscamelspaceeffect.comfinalcutproworld.netgoodbeatsstore.usmacos-sierra.comapple-pay.wangapple.cmapple.com.pyapplepay.tvbeats-headphones.usicloudmarket.netintrinsity.net
+macos.infoapple-imac.comapple.com.sg	ikids.comquicktime.com.braapl.twapple-mapkit.comapple-store.wangapple.com.sviclouder.netimac-apple.com	myorg.bizwwwipodlounge.comads-apple.com.cnar-live.net
+emtlic.netipod.ptapplestore.com.ptbeatsbarrahouse.com	imovie.usskyvines.netalphapushpin.netapplestor.comappleswift.com	axple.combeats1.com.cnfirewire.cl	icloud.hu"itunes12daysofchristmas.com.ptipod.coitunesradio.sn
+swiftui.cnwpewebkit.orgappleschoolcontent.comdesbloquear-celular.netinsidear.cn
+net.gr5lml.org1to1conference.com.auagendafest.comapplebrasil.com.brtipsapple.comapple-dns.com.cnapple.sk	icloud.seimac.conaprtcvcfaqa.comresearchandcare.orgar-utopia.comemotionuniversity.com
+ipadair.cmitunesradio.comsurveysapple.comappleaustralia.netcheapbeatsbydre.usexperiences.appleicloudaccess.netipodtouch.colearnsprout.netmyicloud.netapplenewsapp.comstreamquicktime.netapple-expo.comapple-expo.euapplestore.com.cndrdre-beatsheadphones.usicloudalliance.netipadmini.lkmacintosh.com.ptairport.infoappleenews.comappleid-applemx.usapplestore.com.joapplestore.com.ruemotientnetworks.infoicloudmedia.netiosinthecar.comapple.com.boappleid-applemx.comipodcleaner.commetapushpin.infopowerbook.comxn--hxtr4rozx.xyz12diasderegalosdeitunes.clapplecare.comappmediagroup.comemotientsystems.netappletvos.net
+datoco.comfaceshift-studio.comicloudsetup.comipod.hkipod.isipod.rsmicrovision.bizakamaized.netapplestore.com.esaugmentedmetropolis.com	beats1.cnfakebeatsbydre.us	icloud.ro	icloud.siisurvey-apple.comappleafrica.com	appple.usbeatsbydrecheaponline.uschannel.supporticloudlet.netmetaioworld.commonstersbeatsbydre.uswebmate.comapple.siapplecomputers.co.nzapplesc.comappletaiwan.comiphone.storeipodrocks.com.au	nic.appleprimephonic.comapple.com.peapple.roipa-iphone.netmacintosh.infomacruby.netnext.comapple.rucomputervisionbenchmark.nethighboltnetwork.neticloudlive.netimac.grinsidear2018.com
+itunes.riomac-mini.comagruimjfsklcyp.comappleappstore.cnarbenchmark.netbeatsone.netimacapplecomputer.com	ipods.commacbooksale.commacosxserver.comapple.frapple.ieapple.ttapplestore.comipodnano.com	uj139.comwebobjects.co.ukwwwapplecom.netapplethunderboltdisplay.comicloudoffice.netjunaio.mobimacreach.netvocalserve.com12diasderegalosdeitunes.comacbookair.inforesearchkit.tvapplestore.com.phaugmentmyreality.com
+ipadair.jpiphone4s.com
+macbook.usapple-mywellness.netdatonuvo.orgfacetime.photographyquicktimestreaming.net
+xserve.comabolfvfpvyma.inairtunes.comapplepremiumreseller.com.auemotientsystems.infojetfuelapp.comiclouding.netapple-online.comapple.com.vedashwood360.comemotient.usgliimpsedirect.comitools.infoitunesradio.siappleid.comapplemusic.combeatsdreus.usfaceshift.atfirewire.com.briclouddrive.net	itunes.chjunaio.infoapple-usa.netapplemusicconnect.comapplestore.net
+com.deicloudlite.nettaron.usturiosity.org	acot2.comapple-wallet.comapple.inar-benchmark.comdrebeatsheadphones.us	ibook.commac.com	macpro.ptappl.comapplepaysupplies.netfacetime.netimac.com.ptmyapple.net	zpple.comapple.com.trapplestore.qa	iphone.pt
+kts-ae.netmacprices.comtlstestwebkit.org
+apache.orgappleiphone.huapplepaycash.cnapplewatchseries3.netinsidear2024.commyaugmentedcity.comunifeye.netalpppyqwrlnoerr.netapplepencil.netappstore.ph
+metaio.netvocaliq.co.ukwwwresearchkit.comapple.coapplestore.chbestbybeatsbydre.usbuydifferent.netipod.tw
+metaio.bizfirewire.eu5lml.comapple-darwin.orgappleaustralia.com.auapplemagickeyboard.combeats1radio.com	iphone.de	itunes.huapple-wallet.orgappleid-uk.usappsforearth.combeatsep.comicloudfriends.netimovie.cameraiphone.com.ptnothingreal.comasto.reemotientsoftware.bizicheapestbeatsbydre.us	icloud.ismapmyvenue.com	ubnw.infowebobjects.netwwwlapple.com!12diasdepresentesdeitunes.comalchemysynth.comapple-store.comapplemusic.wangapplepaycash.tvbooklamp.net
+edge.appleicloudwidgets.netaperture.cameraar-benchmark.netimac.rsimovie.photographyipodtouch.comitunesparty.commacbookair.hkmapsense.orgapple-geo.comappleone.clubbeatsmonstercheap.usfaceidglobal.comquickdraw3d.comapple.nlappleclub.com.hkapplepaysupplies.com.cn
+avilus.orgimacapple.comitunes-nocookie.commylcloud.nettvappstore.net3banana.comibook.co.nzijtbfwrvydan.com
+junaio.biz
+newton.comtheapplestore.comturkexperiment.comwholesalebeats.usicloudpeople.netmacbookair.commach-os.comiclouderp.netappleantilles.comapplepaycash.com.cnemotientsystems.mobiface-shift.com
+iclnud.cominsidear2023.comtestwebkit.orgapple-watch.com.ruappstore.myalphapushpin.infoapp-store.wangapplefinalcutproworld.combeatsbydreheadphones.us	ichat.comitunesu.com
+kts-af.netmacboxset.combeatsbydreus.usbeatsmusic.co.incomputervisionbenchmark.orgipodnano.netmacbookpro.com
+metaio.comnewsroom.appleamdknmotredqcq.comapple.huarengine.netavatar-store.comicloud-isupport.comiphonecase2013.comipoditouch.commacmini.comicheapestbeatsbydrdre.usiphoto.photographyitunes.com.brakibantechnology.netappleonlinealerts.comfoundationdb.orgimages-catch.netapplemagickeyboard.netapplenewspublisher.comapplepay.jpburstlyrewards.comiphonehangzhou.com	pandav.uspowerschool.comapplestore.hkapple-inc.comapple.hamburgaugmentedrealityengine.comavatar-cam.comquicktimelive.infounifeye.orgapplestore.infoaknotepad.comappleone.hostapplezh.comitunesstore.co
+mac.rsmusicanalytics.orgplayquicktime.netapple-ipod.caapple.com.uyapplecare.info
+ipadair.hkiphone4.commacbook.com.pt
+omtrdc.netsemetric.netapplestore.co.jpipadbookclub.net
+me.com
+net.auyourapple.comibook.eu
+appl3e.comapplenews.hamburgapplepay.hk
+metaio.orgpowerbeatsbydrdre.comstreamquicktime.comapplecom.comapplepay.com.twapplepay.hamburgbeatsbydr-causad.usitunesradio.nalivephotos.tvmacbookair.co.ukquicktime.neticloudo.com
+appletv.frapple-dns.netapplepays.comidmsa-apple.nettheapple.comtheitunesdownload.comapplestore.cn
+appvpc.netthink-different.eu	unaio.orgapple.storeapplecomputer.co.nzappleone.websitebeatsbydreusa.usclwfnpueywccc.inhopsketch.comicloudfeed.net
+qapple.comapple-enews.comapple.com.cnapple.czapple.jpfinalcutproworld.com	icloud.fiacxpress.comapple.tvapplemagicmouse.comapplestore.com.eecatalina.hkipadair.com.esipod.ru3banana.netapplesurveys.combeatsbydre.proituneas.comitunesradio.riomacreach.compolarrose.netspruceuserforums.comapple.lkappletvstore.net
+com.ttentailo.comogmento.net!villanovachileatomic4321.blogapple-inc.netapplecare.euapplestore.phaugmentedrealitynetwork.combeatsbydrcheapoutlet.usmyworldar.comappleexpo.euappleweb.netgliimpse.comgraphchi.com!12diasderegalosdeitunes.co.ve	co.nidemounit.netfirewire.comicloud.net.cninsidear2014.comphotobooth.cameraapple-downloads.comapplewatch.tvfaceshift.bizichat.co.iniphone-collcase.commoviemetric.compredictiveappworld.com	acdn1.comairport.comapple.com.twbestiphonestuff.comapple.saapplehongkong.comappstore.com	beats4.cn
+junaio.net
+pasemi.combeats-bydrdre.uscatch-trunk.netitunesmusicstore.comquicktime.tvwrkflow.appwwwmacbookair.comapplestore.co.ukemotientuniversity.comicloudsales.netquicktime.ccrememberingsteve.coma-beatsbydrestudio.usapple-darwin.netapplecomputer.comar-engine.combuy-different.netcatch-trunk.commacbookair.com.aupeek-pop.netarutopia.combeatsstore.usedu-research.org
+iclotd.comsimplyipod.com
+akadns.netappleshare.infoapplewallet.tvapplescreensavers.com
+beats1.neticloudbox.netmacbookair.jp"12diasderegalosdeitunes.com.veapplecomputer-imac.comapplecomputer.krarbenchmark.com
+com.affirewire.orghighboltsystem.net	ibook.netapple.pkapplecomputer.com.cnicloudinstant.netiphonegermany.comipodgamecenter.netisurveyapple.comlala.comlive-photos.netalphapushpin.comapple-store.netapple.com.auapplemalaysia.com.myapplenewsformat.comappleshop.co.ukbeatsbydre.com.brbuyaapl.comapple.photographyapplecare.wangapplefinalcutproworld.orgforthecolourful.orgipadpro.buzzmanualsinfoapple.commzstatic.comregisterapple.comapplecare.cc	icloud.chicloudready.net
+ilife.wangrememberingstevejobs.comthinkdifferent.usunionbaynetwork.net
+yessql.netappleonline.net appleoriginalproductions.comiphone.hostmy-beatsbydre.usresearchkit.netsemetric.orgspruceuserforum.nettheshimmerapp.comapplepaysupplies.cnapplereach.comcommunitiesapple.comexperience.appletruedepth3d.comapple.com.dobuyaapl.netitunesapple.cnapple.kremotionuniversity.orgicloudos.deimac-applecomputer.comitunesu.orgmac.wangthinkdifferent.infoapple-ibooks.cnapple.bodrdreoutlets.usemilytravels.netfoundationdb.net	itunes.clservicetalk.ioapple.mybeatswholesale.usimokapp.comipod.esmacbookpro.netmusickit.netripmixburn.comwuxiapple.compowerbook.infopublishingsurvey.comappleiservices.comar-live.comdiscussionskoreaapple.comsherlock.infoapple-cloudkit.com applepaymerchantsupplies.netaugmentedrealityinsider.comdevice-manager.us
+ipad.co.krmacpro.com.ptquicktimetv.inforesearchkit.hkcheapbeatsheadphones.usdiscussionsapple.commacintosh.euyessql.infoiphone5.com	itunes.us
+pittbos.iosirikits.comtouchidpurchases.orgaaplnews.comapple.caapplepeekandpop.netbeatsepheadphone.com	icloud.jpipod.com	itunes.caapple-studies.comapple.plappstore.co.idcheckrepairapple.com
+inuvos.comvelocity-engine.comapple-store.cnappleone.audio
+i-book.comituneslogin.netquicktime.com.auquicktime.euapplepaycash.netappletips.netembarkthere.comforthecolorful.orgimacshop.netischool.comapple.co.krappleone.chatcheapnbeatsbydre.usicloudlets.netsilu.netapple.rs
+i-book.neticloudspace.netiphonerip.netshopdifferent.bizaliapple.netfilemaker.comipod.caresearchkit.orgsigntime.appleapplestore.meimovie.com.brimoviefest.comtuplejump.comapplexpo.netaugmented-solutions.com	chomp.comfaceid99.comipodcentre.nlqttv.netapplefinalcutproworld.netapplepaysupplies.berlin
+applle.comemotientsoftware.neticloudpad.netiphone.com.auipod.ltairport.brusselsapplecard.tv	dotmac.detouchidpurchases.net12diasderegalosdeitunes.gtarengine.com	awdnp.net
+datoco.orgicloudmail.neticloudpay.netitunes12tagegeschenke.com	qt-tv.netapplestore.cmcarekit.orgicloudkeychain.com
+shazam.com!12diasderegalosdeitunes.co.crapplecoronavirus.combeatsepwireless.comcustom-beatsbydre.usilife.gr
+ipadair.fr
+carbon.comitunesradio.jomacintosh.usbeatsbydrdre-store.usbeatsbydre.com.cnbuyaple.comchezaimee.netdesktopmovie.netdrdrebeatssolo.uspeekandpop.nettheapplestore.com.ptagruimjfsklcyp.netappletv4.com.cndata-science-summit.com
+ecgapp.net
+ipodrip.caitunes-apple.cnapple.atapple.ukappledarwin.net
+appleos.tvapplewatchsport.combeatsbydrdrestore.usicloud-sandbox.comakamaitechnologies.comapple.co.nzapplereach.netbeats2.com.cnhighboltnetworks.neticloudradio.netipadair.com.brwwwapple.com
+a0pple.netmacports.orgpowermac.infoapplepaysupplies.comicloudshare.netapple.sgapplestore.com.au
+earpod.netimac.comitunesuniversity.netnewdrdrebeats2013.us
+roivis.comapple-dns.comapple.co.mzappleone.guidear-browser.infocheapbeatsbydresale.usimac.eumacbookpro.usmacbooks.usapple.beappleconcert.comapplepay.infodatobot.comicloudmeet.netinsidear2015.com	iphoto.us
+macbook.hkairtunes.infoapplecomputer.com.twapplegermany.comemotionuniversity.infoibookpartner.com
+icloud.comicloud.com.cn	ipad.wangamazonaws.comapple.eudvdstudiopro.infoemac.infilmmetric.comgraphlab.org	icloud.fr	iphone.esapplecomputer.co.inisight.cameraitunesradio.grmacintosh.ptmonsterbeats-sale.uswebobjects.euwwwapple.netapple.com.brapple.com.co	icloud.vniphonetransfer.netmacbookair.esmacosforge.netnechwuqneijj.netservices-apple.netaple.com	icloud.skmacruby.orgmobileme.dkoneline-apple-store.comunifeye.bizapple.com.ptapple.isdiscusfarm.usemotientsoftware.comthinkdifferent.euvocaliq.comapple.com.padatoanalytics.comentailo.orginsideaugmentedreality.comresearchkit.cnsunglassesclearances.usapplestore.com.hkiclouda.netinsidear2020.comtouchidpurchases.com	apple.carbeatsoneradio.comgeoport.comtexture.comwhiteiphone.comapplelivephotos.netapplestpre.comavateer.comicloudlife.netimoviestage.comiphoneunlockimei.comprivacyisimportant.comalphapushpin.orgapple.cnappleid.orgapplestore.com.plapplewallet.comaugmentourreality.commacintosh.com.brgoodbeatsoutletus.usmacbookpros.comsurveys-apple.comapple.ltappledns.cnappleid-iclou.comgliimpse.usiphone4.com.brshopdifferent.org12dagenkerstbijitunes.comemotient.orgforthecolorful.net	icloud.lviphoto.cameraipod.nolivephotos.cnpowermac.com.br12diasderegalosdeitunes.hnalpppyqwrlnoerr.com
+appple.comfaceid99.netpretendco.comtheapplestore.ptwalledgarden.schoolappleid.hamburg
+datoml.comemotientnetworks.biz
+unaio.mobiapple-livephotoskit.comapple.byapplecentre.com.auapplestore.krapplestorepro.eubeatsbydresolohd.usmacbookair.co.krfaceshift.in
+hopstop.seids-apple.comtrax.com.cn	unaio.comxn--fiqs8sxootzz.cnapple.lv	apple.netappledns.com.cnapplelivephotoskit.commacos.com.aumonsterbeatsteam.us	acdn3.comapplegeniusgrove.comicloudmusic.net	itunes.mx
+iwork.wangreform-apple.comarmusement.comfinalcutproworld.orgnewbeatsbydresale.usapplestore.com.mydesktopmovies.orgios-icloud.comiphone5s5case.comipod.com.auipod.com.hkipodshop.com.au
+airport.euapplecare.berlinarengine.orgaugmentedreality101.com	beddit.tvicloudblog.netidvd.eu	mptec.com
+appleid.hkar-live.org
+ipadair.tw
+ipod.co.za
+jtunes.compowerbeatsbydre.compowerbook.cctheatremode.com9991999h.comapplemx-icloud.comapples-msk.ruapplestoreindonesia.comappletrackpad.comcheapbeats.usedu-research.comisurveysapple.comapplecomputer.bizapplewallet.orgdesktopmovies.netdvdstudiopro.orgemotientsoftware.orgitunesessentials.commyappleid.comquicktime.info
+apple.newsapplecomputer.hu	icloud.de	icloud.omisurveys-apple.commacbookair.com.es
+machos.netpublishing-research.com
+com.fr
+mac.euphotobooth.photographyswiftplaygrounds.orgapplecentre.infoitunesmatch.comlostmy-apple.comdrebeatscheap.usemotient.bizintrinsity.orgnaprtcvcfaqa.netwswplwtctkjxeo.comwwapple.neticloudhome.comipad.deiwork.se
+uk.comitunes12daysofchristmas.commacintoshsoftware.comapplepay.berlin applepremiumresellers.com.auonescanner.comwwwlapple.netappletestcase.comimoovie.comitunesradio.ugapple.pritunesfestival.comapple-icloud.cnapplestore.com.roaugmentedcitadel.complacebase.caappleid.berlinapplestore.com.bnflybymedia.usxn--ohq11k7pl25iyo8a.cn12diasderegalosdeitunes.peapple.moviebeatsep.orgdigitalhub.comitunes.co.th
+macbook.cowebobjects.comapple.com.mxcomputervisionbenchmark.commetapushpin.netthe-apple-store.eudeveloper-advisor.comgameofbooks.net
+ialoud.comicloudpc.netapple.itappleexpo.infoapplewatchedition.comcollab.servicesicloudexplorer.netitunesuniversity.commonstercity.ustouchid.info 12joursdecadeauxdeitunes.comaplestore.comapple-computer.comapplemasters.infoapplepayeurope.comarbenchmark.org!associatedpartytestwebkit.org	unaio.bizappleappstore.tvapplecare.hamburgapplestore.sgcloudkit.iohighboltsystems.netipod2download.comitun.esitunesradio.ru3rdpartytestwebkit.orgaperture.photographycheerwholesale.us	iwork.comtheapplestore.co.ukunifeye.mobivelocityengine.com	acdn2.comapple-darwin.comapple-pay.comapple.co.crapple.co.thapple.deappleonline.com
+bigdoc.netapple.co.ukapplecomputer.cnapplescript.comapplestore.co.ugapplestore.com.grdarwinsource.org
+emtlic.comipod.deapplecomputer.com.hkapplesiri.cnbeatsoneradio.orgipod.com.cnipod.euitunes12daysofchristmas.nllearnsprout.commacappsto.reappleiphonecell.comipod.gr	itunes.hkmacbookair.com.ptmacruby.compublishingsurvey.orgshop-different.orgtheapplestore.usappleyouraccount.com
+com.lk	emagic.de
+icloud.orgiphoto.wang
+ipod.co.ukisight.photographytheapplestore.euappleinclegal.com
+com.sninsidear2022.com
+iphine.com	iphoto.eumakemymixtape.comxavier-music.com12joursdecadeauxdeitunes.frcamelphat.comitunesradio.tvvocalbookings.com12diasderegalosdeitunes.comapzones.com
+co.comfinalcutpro.comicloude.netitunes.com.hkbookgenome.netqatesttool.com	icloud.eeicloudads.netapple.meapplestore.ccbeatsoneradio.netdvdstudiopro.com
+ipod.co.nz
+itunes.comabbloccdn.comapple-hk.comapplefilmaker.comapplepaysupplies.infodiscussionsjapanapple.comidmsa-apple.org	iphone.rumagictrackpad.comapple.jo
+homepod.cnhoostop.comicloudwiki.netimessage.tvitunes.moviemacosx.infoubnw.net	acdn4.com#augmented-reality-solutions.com
+com.gymoyanar.comappledesigns.combeatsep.netdatafabric.netdesktopmovie.orgfacetime.cameragraphchi.orgituneslatino.commacbook.wangicloudcell.netapple-appstore.cnapple.soapplemaps.usburstly.netcodifiable.comcomscoreresearch.comemotientsoftware.infoapple-myhealth.netapple.ptappleaccount.netapplechile.cldatoinc.comicloudtouch.netinsidemacintosh.com
+iphone.comapplemusicfestival.netipadmini.cmipod.com.ptipod.com.twlojaiphone.com.brmacbookair.ptmacos.ustouchidpurchases.infoapple.com.niappleone.filmdatasciencesummit.infofind-apple.com	iphone.rsiphonecases100.comjustbeatsbydre.uslivephotos.com.cn12diasderegalosdeitunes.crapple.bgar-benchmark.orgemotienttechnologie.netinsidear2021.compublishing-survey.comunionbaynetworks.netwebobjects.infoapplescript.infoappleappstore.netappleaustralia.comapplepaysupplies.tvapplersvp.com
+ipadair.ieitunesradio.twmusicanalytics.netaapple.com.brapple-maps.cnappledarwin.com	co.rsdatoanalytics.orgemotient.mobiemotientnetworks.netresearchkit.infoairtunes.netapple.fictch.itilecture.co.nzitunesfestivals.com
+macbook.tw
+webkit.orghighbolt.netappleone.cloud!applepaymerchantsupplies.infocups.orgdvdstudiopro.netface-shift.chmapsensejs.comworkflow.isicloudnavigator.net"12diasderegalosdeitunes.com.hnapple.cameraapplenews.tvapplewatch.twar-browser.comicloudtube.net	ipad.hostapple-dns.cnecgapp.com.cn	ipad3.com	iphoto.seipod.frmobileme.commonster-beatsheadphone.usswellapp.netapplestore.deapple.usbeats-soaho.usbeatsstudio.usdvdstudiopro.bizgliimpse.orgitunes12days.comlatticedata.comappleicloud.cnapplemusic.coapplestore.wangmacossierra.compublishingresearch.orgshop-different.comswiftplaygrounds.netunicode.orgbeatscheapsale.usicloudos.net
+macbook.ptquicktime.comthetamap.comdatascisummit.commacbookpro.com.aupolorose.netunicode.netblog.brhop-stop.comicheapbeatsbydre.usicloudsecure.neticloudworld.net
+imac.co.nzitunesradio.cn!los12diasderegalosdeitunes.esapple.noapplecomputerimac.comcitya-r.comicloud-apple.cnmonsterbeatsbydrecheap.usomegamap.com	qwapi.com
+unstyle.usapplestoreonline.comforthecolourful.netiphonecase5.comtracking-location.comxn--czrs0t4phtr3a.cnapplecenter.cn
+com.pr	icloud.cliphone.wangiphoneplus.wang	itunes.uk
+prismo.com	swift.orgclarevision.comicloud-content.comsiri.comtryrating.comyounaio.com	apple.xyzitunes12tage.comwebkitgtk.orgwswplwtctkjxeo.netapple.svapplebk.net
+icloudo.deresearchkit.com.cnwebobjects.dewww-sms-apple.comapple.dkapplemusicfestival.combellytime.orgglimpsedirect.comipod.com.sg
+mac.com.aumacosforge.comswiftui.com.cnaaplimg.comcossutia.comemotient.net	itunes.coshop-different.net
+touchid.tvwzrzviwsz.comapplecomputerinc.info
+com.mgface-shift.defearsomepanda.cominsidear2019.commog.comunifeye.comicloudo.netimac.oneinsidear2016.comipod.netmusicmetric.orgcityaugmented.comfaceshift.cnipad-hoes.net
+junaio.org
+myipod.netakibantech.net
+appl-e.comapplehongkong.com.hk
+µ
+GOOGLEearthstream.comgoogle-answer.comgoogletv.orghtml5rocks.commobilegoogle.org	txvia.comadsenseformobileapps.comblogspot.cv
+com.sl	google.bigoogle.co.jpgoogle.com.nigoogleanalytics.comgooglequiz.comgoogleoogle.org
+com.tj
+g.pagegooglesimplex.comlrgx.comblogspot.ca
+kaltix.net	nncc.infoquickoffice.comthegooglestore.comappspot.com	google.kzgoogledesktop.comgoogledigital.infogoogleearth.orggooglegoods.comteam7365.com	21150.comgtempaccount.comgoogle.com.brgoogleblog.orgigoogle.orgkangkang.biz
+com.cafrooglegoogle.comgoogle.co.ls	google.je
+xvid-x.orggoogle.co.mz	google.gegooglepapers.infoverilystudyhub.comwithgoogle.comadgoogle.net
+dbanks.orgfirebase.comfourth-party.comgoogleimagesearch.comgooglesucks.netmygoogle.com
+saynow.comblogblog.comgoogle.com.ly	google.iegooglepage.org!googletraveladservices-cn.comtoolbargoogle.comgoogle.co.crgoogle4mp3.comgooglecnapps.cngooglewireless.orglike.comxn--ggle-55da.comgoogle.com.np	google.dmgoogledigital.orggooglequiz.org
+goolge.com	orkut.orgpicasaweb.comuranusgoogle.comdeja-tracker.comgooglecapital.combaselinestudy.orgglobalgamerscenter.netgooglelocal.netsketchup.com	google.lvsellwood.net
+golang.netgoogle.com.qa	google.srgooglelibrary.netdejadiscussion.comgooglebrowserbuttons.comgooglegear.orggooglemicrofilm.net
+j2objc.orgmeasuremap.netpostini.comanswer-google.comgoogle.co.zw	google.ttblogspot.aedeja.comggoogle.comgooglemovies.org
+gppgle.com
+revolv.comwappdapag.comwwwpiccassa.net	blink.orgblogspot.pt
+com.na
+fflick.comfourth-party.netgoogle.com.sbgoogle.com.sggoogleads.comgooglesms.orgblogspot.com.brblogspot.lidigitalassetlinks.orggoogle.com.trblogspot.gr	google.at	google.bjigoogle.comadwordsexpress.combluestacks.comdejadiscussions.comgoogle-computing.comgoogle.co.kegooglecomputing.comgoogleearth.netgooglemicrofilm.comblogspot.sk	google.cggoogle.com.py	google.ms	google.vcgoogleblows.netkazimierczuk.netnomulus.foo	95539.com
+elgoog.netg.cngo-lang.org	google.lt	google.mdopensourceinsights.devtelageo.comadwordsexample.comanswergoogle.commobilegoogle.neturchinstats.comutlemming.org
+verily.comchromecast.comcloudfunctions.net
+com.afwomenwill.com	x.companyearthgoogle.com	google.algoogledomains.comgoogleearth.comadvertiserscommunity.comadwords.comclinilab.netgoogle.com.omreturnyoutubedislikeapi.comzipdash.comggooglers.org	google.sk	google.sm	google.tkgooglenestcommunity.comgooglereader.net	tfhub.devgooglecommerce.com	kaggle.ioneptunegoogle.combumpshare.comgoogleaccelerator.comgvt7.comquestvisual.comconscrypt.orgget.newgoogle.com.do	google.nrgoogleadult.comtongwen.net	ytimg.com
+apigee.comblogspot.comdartsearch-cn.net
+orkut.infoplutogoogle.comstudywatchbyverily.orgblogspot.mrfuchsia.dev	google.lu	google.mlqiao-cn.combandpage.comcanalportugal.info
+com.cuconscrypt.com"googleacquisitionmigration.comgooglebuyers.comgooglefoundation.comgoogleprint.infogoogleguy.comgooglequiz.netgoogleratings.com
+googlr.comonefifteen.orgjaninaordmann.comkaggleusercontent.comtimeoffrequests.comblogspot.am	godoc.orggoogleanswers.comgoogledoodle.orggooglefoundation.orgiamremarkable.orgissamghanwi.commy-google.comearthender.comlanternal.comstxmosquitoproject.netgooglebuy.comblogspot.ru	g-tun.com	google.stgooglemovie.orggooglepapers.comgooglereader.orgblogspot.mxfroogol.comgoogle.com.aigoogle2.comonefifteen.netsnapseed.compicasaweb.orgdeja.net	google.aejinjilake.netblogspot.com.bycampuslondon.com
+elgoog.comgoogle.com.ghgooglemovie.netkeyholecorp.com
+tapata.net3576.net38389438.comblogspot.se
+kaltix.com	admob.comampproject.orgblogspot.hk
+com.nfgooglebox.infogooglemovies.net
+elgoog.orggoogle.com.bnmypicasa.comanswers-google.comgateway.devgoogle.venturesgooglelabs.netgstaticcnapps.cnuseplannr.comadsensecustomsearchads.comblogspot.snfourth-party.orggipscorp.comgoogletoolbar.comgooglevideo.bizusvimosquitoproject.comadwordsselect.net	coova.orggooglesatellite.comgoogletalk.orgmarsgoogle.comsergeybrin.netwebservicehost.comdontswitch.comdoubleclick.cnduck.comgoogle.com.uygooglearabic.com
+guugle.orghabsplanet.compxcc.comblogspot.dkfirebaseio.com	google.ch	google.kggoogletv.comarabicgoogle.com	google.imgooglesms.inforecaptcha-cn.netchromium.orggcalendar.comgooglelibrary.orgoneworldmanystories.comgooglecom.comgooglesidebar.netpicasaweb.netfloonet.goog	google.nuthinkwithgoogle.comblogspot.jpblogspot.lu
+gdrive.comgoogleoogle.comwithyoutube.comdejastinks.comgmmgjdwap.com	google.btgoogle.com.bh	google.gpgooglefoundation.netgooglemusic.comgooglesucks.comusvimosquito.com	gchat.bizgoogle.com.jmgoogleflights-cn.netgooglepapers.netallevil.orgdejanews.comglobalgames-center.net	google.dzgoogleme.comq8planet.comblogspot.co.zagoogleadservices.comgooglemagazines.infogooglesms.us
+wallet.comgoogle.com.mtgoogleregistrar.comgoogletalk.infoigoogle.net
+tampe.infoxn--ngstr-lra8j.comblogspot.co.id
+g00gle.comgoogle-reader.netgoogle.co.il	google.essaturngoogle.comgooglebox.netgooglemagazines.orglegalretrievals.google7sou.comgmodule.com	google.gygoogleapis.comgooglejournals.comgooglelyrics.comwritely.comgoogle.com.argooglelabs.orgpolymer-project.org
+v8.dev
+admeld.comhowtogetmo.co.ukkeytransparency.fooorbitera.companoramio.comunfiltered.newswidevine.com
+com.google	debug.comgooglezip.netgoogleshopping.orggooglewifi.infohwgo.comwapgmmgjd.com
+asp-cc.comdart.dev
+google.net	orkat.com&"semanticlocation-pa-googleapis.comtensorflow.orgblogspot.nlgoogle.com.mysmartprogrammer.comstcroixmosquitoproject.com
+gogole.com	google.ba	google.rwgoogleimages.comgooglemail.bizsynergyse.comtimeoffrequest.com
+kaltix.orgconversionuniversity.comearthviewer.org	google.bsgooglemail.infogooglevideo.comngoogle.comgoogledirectory.comgoogledrive.comgoogleshopping.comblog.google	google.ga	google.nlgoogleblog.netadwords.net
+adwords.nlblogspot.bggoogle.co.zm	google.gfgooglegear.netrecaptcha.nettiltbrush.comgoogledirectory.netblogspot.mkcrr.comgoogle-compute.comgoogle.com.hk	google.snjupitergoogle.comgooglebase.comiam.soygoogle.co.tzgoogle.com.mxgoogle.com.ng	google.degvt0.comrun.appdialogflow.comfrooogle.comgoogleadapis.comgooglebot.comgvt5.comblogspot.com.cygoogle.infogooglewifi.orgquiksee.com
+sheets.newstxmosquito.comthecarbonneaus.netwwwpiccasa.netfloralartbyamy.com	google.pt	google.tngoogletagservices.comyoutube-nocookie.com2mdn-cn.netadvertisercommunity.com
+google.devgoogleproxy.comgooglesidebar.com	orcit.comwwwgoogleoogle.comyourmailhost.netappbridge.iofastlane.toolsgoogle-syndication.comgooglefiber.comgooglemovie.infogvt2.comxn--gogl-0nd52e.comblogspot.qachinagoogle.comdejanews.org	google.tg	google.vutalageo.comwebpkgcache.com
+chrome.com
+googel.com	google.tlthecleversense.comzukunftswerkstatt.de
+appsem.comblogspot.fr
+fitbit.com
+gewgle.com	google.isglobalgamers-center.netgoogleearth.infonumgoogle.comwebmproject.orgwomenwill.mxwwwpicassa.com	google.sigoogleblog.infothinkquarterly.comblogspot.algoogle.co.nz	google.la	gmail.comgooglemail.usgooglenews.netgoogleprint.bizgooglesms.biznwiz.bizridepenguin.combaselinestudy.com	coova.comgmodules.comgoogle.com.pagooglesidebar.orgmadewithcode.com	google.dk
+kaggle.comyoutubegaming.com265.comarabgoogle.comdartpad.devgigagoogle.comgooglearchive.comgotgoogle.compyra.comappliedsemantics.comgooglemagazines.comgooglemovies.inforapidrefocus.comstudywatchbyverily.comblogspot.ba	g.devgoogle.com.bdgoogle.com.ec	google.mumy-deja.netblogspot.hrget.devgoogle.com.lbgooglesverige.comprojectara.comwwwadwords-select.comwwwgooglecom.com
+apture.comfeedburner.comgooglemembers.comweltweitwachsen.dexn--9kr7l.comgoogle-analytics.comgooglelecture.com
+webrtc.org	google.azgvt3.comjennifer-wanderer.comgoogle.co.bwgoogle.co.zaggooglers.net	google.bgkeyholecorp.netkeytransparency.com	google.cn	google.fm	google.acblogger.comblogspot.ltgooglecompute.orggooglecomputers.commydejanews.comprivacysandbox.com	google.frgoogleit.netblogspot.com.eeflutter.dev	google.iq	google.rogoogleporn.comkarsanadolulisesi.comthedinnerpartynetwork.comgoogle-answers.com	google.cl	google.runear.byon.heresignacon.netweb.dev
+google.cat	google.jo	google.seblogspot.bjgoogle.co.idgoogle.co.uzgooglevads-cn.comcrashlytics.comblogspot.com.mtcloudrobotics.comgoogleventures.comhey.boo
+oauthz.comwwwgoogle.com0emm.comgooglemail.comgooglesatellite.net
+minzhu.orgseedandsaplings.com
+slides.newbumptop.netdoubleclick.comfridata.netgooglelibrary.comgooglereader.infosumitbudhiraja.comblogspot.chgooglegroups.com
+picnik.commercurygoogle.comgoogle.com.bogoogleadsserving.cn
+gstatic.cn
+api.aigoogleadservices-cn.comgooglemini.com.cngoogleshopping.netgvt2-cn.comsmartprogrammer.netfroogle.comgooglapis.comgooglegalactic.comoasisfeng.com	orkut.biztalkcentral.orgdivesfl.comfirebaseapp.com
+seeabc.comtvsearch.comgoogleit.com
+adwords.be	coova.netfirebase.iogoogle.co.ukgoogleanalyticas.comgooglebay.comsergeybrin.orgfourthparty.orggoogle.co.ma	google.gggooglemicrofilm.orggoogleprint.orggoogletraveladservices.comvenusgoogle.com	xjpop.com
+com.vcgoogleprint.usidx.devmy-google.netadsense.netflutterapp.comgooglecompare.co.ukhindiweb.com	page.linkpageadgooglesyndication.comaskgoogle.com
+com.prcrotales.comgoogle.com.satriple-sss.com	google.as	google.ci	apsem.combon-vivant.netghut.orggoogle.com.khnew.dayopensourceinsight.devblogspot.kr
+com.aggonglchuangl.net	google.cvgooglemastercard.comapp-measurement-cn.comgoogleapis-cn.comgoogledigital.netgooglemicrofilm.infostxmosquitoproject.orgadwordsselect.comchromebook.comgoogleapps-cn.comopenthread.iowwwpicasa.com	yt.bebeatthatquote.comgoogle-reader.com	google.iomeasuremap.come17.orggoogle.co.krgoogle.com.ua	google.eegooglenum.comgooglesponsoredlinks.commainechaos.comwomenwill.com.br	google.ccgoogle.com.fj	google.htgoogleapps.comgoogleweblight.in	orcut.comadwords-select.come-perfumez.comgigagoogle.orggvt1-cn.comwwwpicassa.netcrossmediapanel.comgooglesolarsystem.comgoogletv.netbigcitysmallbank.comcookiechoices.orgm4cs.netadwords-community.comguyindia.com
+ho.orggoogle-desktop.com	google.cm	qcpp1.netsyncraconstruction.comblogspot.tw
+googil.com	google.bfgoogledoodle.comgooglemaps.comgoogleoptimize.com
+ziqing.net
+466453.com	cc-dt.comgoogle.com.pekeyhole.comget.rsvp	google.mngooglebutton.com
+googli.comkeyholecorp.orgpki.googgooglee.comgooglepagecreator.comgooglevillage.comsupport-reverse-smileys.comwhatbrowser.orgearthrender.net	google.tmgooglesearch.netgoogleseek.comgoogle-inc.comgoogleoogle.netmoodstocks.comverilystudywatch.comwebappfieldguide.comblogspot.fiblogspot.siearthender.net	google.gmgoogledoodle.net
+foofle.comgoogleaccess.comtimphanmem.comblogspot.vn	google.me	google.mggooglescholar.comwomenwill.idxzcz.comg.co	ggpht.comgkecnapps.cn	google.ligooglemotherfucker.comaltos.usaveritablebevy.comblogspot.clblogspot.co.atblogspot.co.ukblogspot.is
+goog1e.com	google.djblogspot.co.ke	expire.wsgooglephotos.comgvt6.commy-deja.combook300.comenexpress.app
+google.bizgoogle.com.vntxcloud.netxn--gogl-1nd42e.comeperfumez.com	google.cfmeasuremap.orgbakuhatsu.net	googel.degooglebucks.com	google.ca
+google.org	google.psgoogleblows.comgoogleplex.orgprojectbaseline.comgethealed.org	google.ki	google.usgooglebrowserbutton.comgoogleusercontent.comvelostrata.comwaze.comwwwgooglesyndication.comgooglemaps.orggoogleworld.orgnamingsolutions.comblogspot.rodejatracker.comgoogle3.comget.page	oingo.compublishproxy.com	google.glgooglesearch.comgoogletalk.nethaplorrhini.commeet.newstxmosquitoproject.comblogspot.pegooglecatalogs.comgstatic.comblogspot.com.eg	google.lknon-org.netpicasasoftware.comstcroixmosquito.comandroidify.comautodraw.comdeja-discussions.com	google.ad	google.co	google.czgooglemail.orggooglestore.comdoubleclick.netgooglebuy.netmy-google.orgwherewas.comblogspot.nobumptop.org
+gmmgjd.netgooglelibrary.info	qpdp1.netsavethedate.foowwwpiccasa.comgooglearchives.comjenniferwanderer.comlocalhost.com
+com.bzgridaware.app	waymo.comblogspot.com.trgvt1.comfourthparty.netgigagoogle.net
+go.devgoogleblows.orgxn--9trs65b.com	akwan.comblogspot.co.ilgstatic-cn.com
+guugle.com	orkut.comadsense.comget.howgg-center.netgooglemember.comcloudburstresearch.comgoogle.com.twgooglereader.comloizzos.comon2.comxn--yvonneschrder-rmb.comadwordselect.comdejastinks.net
+ogogle.com
+x.teamyoutube.comappbridge.casilverflute.netyoutu.be
+gmmgjd.organswersgoogle.comgchat.usgoogle-reader.orgurching.com	1ucrs.comapp-measurement.comblogspot.itgoogleblog.bizgooglebox.orgscreenwisetrends.comadwords.orgblogspot.iegoogle.co.th	google.hngoogleanalytic.comgooglewifi.net
+gsuite.comhowtobuyaweddingring.comgoogledanmark.com
+gtalkr.comjamesallen.orgveritablebevy.comwwapgmmgjd.com2mdn.net	google.plgoogleadsense.comgooglenews.orgthinkquarterly.co.uk	dmarc.net	google.bepartylikeits1986.orgpiccasa.netgooglecompute.netgooglesex.com
+picasa.nettongwen.orgabc.xyz
+com.chglobaledu.orgblogspot.com.ar	deps.infogooglemagazines.netgoogleplex.commygoogle.netxn--flw351e.comcatalogsgoogle.comgoogleanswer.comgooglefiber.netporngoogle.comrequesttimeoff.comverilylifesciences.com
+com.mmearthrender.comgooglecalendar.netgoogleshoppinglist.comimpermium.comchromeos.dev	google.wsgooglesex.info
+urchin.comwapgoogle.comblogspot.com.es
+brotli.orgblogspot.czbrocaproject.comdartlang.orggerritcodereview.comcloudproxy.appfastlane.cigoogle.com.plgooglebuy.infogvt9.comitasoftware.comblogspot.uggbrowser.net
+kaggle.netpub.devgooglebutton.netscreenwisetrendspanel.com
+bumptop.cagoogle-access.netcharlestonroadregistry.comearthviewer.netget.appgoogle.co.ingooglecompute.comgooglefinland.comgoogleprint.netgsrc.iogoogle.com.augooglewishlist.comlifescapeinc.com
+pixate.comwwwpiccassa.comxplr.cogooglebox.comgooglegear.comgoogletagmanager.comopenweave.iogooglecert.netnest.compagespeedmobilizer.com	google.rsregistry.googlerichardsbrain.comblogspot.degoogleadvancedsearch.comgoogle.co.ck	google.scfroogel.comkedrowski.com
+gewgol.comgoogleapis.cn
+com.pg	google.tosergeybrin.com	co.ao
+stadia.devblogspot.co.nzdartsearch.netgo-lang.netgoogleplay.comgooglereviews.comsumutpos.comweb.appgbrowser.orggoogleoptimize-cn.com	1e100.netbazel.buildblogspot.bebumptop.commobilegoogle.infopolymerproject.orgdevsitetest.howgoogle.co.hugoogle.com.phgoogle.com.svgoogle1.comgooglebuy.orggooglesatellite.info	whats.new
+google.com certificate-transparency.orgfirehunt.com	google.figoogleclips.commargin15.commobileview.pageblogspot.com.uyblogspot.rsgooglesucks.orggoogle.com.co	google.pngooglelocal.orgatlantis9.orggoogle-reader.info	google.gr	google.hr	google.tdxn--yvonne-schrder-5pb.comblogspot.com.coblogspot.tddocs.newearthviewer.com	cs4hs.com
+golang.comgongyichuangyi.netgoogle.com.cygooglejobs.netv8project.organgulardart.org
+golang.org	google.amblogspot.mdgbrowser.comgooglesatellite.orggooglewireless.netgooglestuff.comgooglelabs.infogooglie.com
+latiff.biztestgmacrfc.comgooglesyndication.comgoogletagmanager-cn.combdn.devgoogle-access.comgoogle.com.gtgoogledirectory.orgmfg-inspector.comblogspot.regooglecache.comgoogleinstantmessenger.comjanina-ordmann.compittpatt.comschemer.comverilystudywatch.orgblogspot.com.ngwwwwgoogle.comchroniclesec.comdejanews.netgoogle.co.vegoogleads-cn.comgooglebutton.orggooglebuttons.comgoogleit.orggooglesms.net	gngjd.com	googl.comkimphotosoftware.comozhorde.com
+com.gidestinationurl.comdoubleclick-cn.netfinanceleadsonline.com
+gcr.io	gmale.comgooogle.com	google.cdgoogle.com.pk	google.ne	google.vgblogspot.com.audejasucks.nethdrplusdata.orglorcanmurray.comrenquan.orgadwordsselect.org	google.shcodespot.comgoogleblog.comgooglecatalog.comgoogleprint.comgooglesyndication-cn.comthreadit.appwomenwill.inyoutubeeducation.comadmob-cn.comepisodic.comgooglepapers.orgphilipdryan.comwwwadwordsselect.comgoogle.co.uggo-lang.com
+goo.gl	google.hugooglejobs.comjibemobile.compaxlicense.orgsobacka.comdebugproject.comgooglebox.bizgooglecode.comblogspot.sgbumptunes.comchronicle.securitygoogleflights.netmygoogle.org
+picasa.comblogspot.cfcashexperiment.com	co.pndeps.devgoogle.com.eg
+gv.commaterial.ioblogspot.hublogspot.mydodgeball.comgoogle-stuff.comgoogleimageads.comgoogleplus.comgoogletagservices-cn.comgooglewireless.info	gogle.comgoogle.berlingoogle.com.et	google.mk	google.mvgooglearth.comgroupsgoogle.cominfrareddesigns.comcobrasearch.comdataliberation.orggetbumptop.com	google.bygoogle.com.kwgooglesource.comandroid.comblogspot.ingoogle-analytics-cn.com	google.mwkarsfenlisesi.comkeytransparency.org	qatp1.net
+simpel.orgarea120.com
+blogger.eu	co.vidomains.google
+mydeja.netsolveforx.comgogle.de	google.sopageview.mobi
+com.lcdelsolpm.net	google.itmdialog.comappbridge.it	google.no
+gppglr.commarkfong.commy-dejanews.com
+
+OPENWRTopenwrt.org
++
+UBUNTU
+ubuntu.comlaunchpad.net
+2
+FEDORAfedoraproject.orggetfedora.org
+
+ARCHarchlinux.org
+
+MANJAROmanjaro.org
+
+OPENSUSEopensuse.org
+
+DEBIAN
+debian.org
+
+GENTOO
+gentoo.org
+
+ALPINEalpinelinux.org
+,
+NIXOS	nixos.orgnixos.cachix.org
+
+POPOSsystem76.com
+
+MINTlinuxmint.com
+
+ROCKYrockylinux.org
+
+ALMAalmalinux.org
+
+CENTOS
+centos.org
+9
+KDEkde.orgkde-look.orgopendesktop.org
+
+GNOME	gnome.org
+@
+WINUPDwindowsupdate.comwindowsupdate.microsoft.com
+6
+	MICROSOFTmicrosoft.commicrosoftstore.com
+!
+MSEDGEmsftconnecttest.com
+j
+WINSPYvortex.data.microsoft.com"watson.telemetry.microsoft.comevents.data.microsoft.com
+”
+LINUX
+ubuntu.comgetfedora.orgopensuse.orgalpinelinux.orgsystem76.comlinuxmint.comalmalinux.orgkde-look.orgopenwrt.orglaunchpad.net
+gentoo.org
+centos.orgkde.orgfedoraproject.orgarchlinux.orgmanjaro.org
+debian.org	nixos.orgnixos.cachix.orgrockylinux.orgopendesktop.org	gnome.org
+η
+WINDOWSvortex.data.microsoft.com"watson.telemetry.microsoft.comwindowsupdate.comwindowsupdate.microsoft.commicrosoft.commicrosoftstore.commsftconnecttest.comevents.data.microsoft.com
 ¥
-RUSSIA	detmir.rugu-st.ruhabr.comsbis.ruyandexcloud.netozon.devozon.globalgazprombank.rulkk-mosobleirc.rulmcdn.ru	vk.ruwbbasket.ru	x5.ru2gis.com
-5ka.runalog.ruonepricecoffee.comrendez-vous.rurutubelist.ru
-genotek.ru
-gov.ru	mosreg.ru	tensor.ru	twinby.rualfabank.rubestbenefits.rubitrix24.comcdn-tinkoff.rugosuslugi.ru
-mos.ruozon.appozon.comdbankcloud.ru	hh.rumosenergosbyt.ruozon.travelreso.rurussianpost.ruvkusnoitochka.ru
-vtb.rubitrix24.net	lamoda.ruleroymerlin.ru
-mvd.ru	rutube.rux5static.net2gis.rudetmir-stats.ru
-invitro.ru	questa.rusber.rutbank.ru	wb.ru
-x5paket.ru
-beeline.ru	pochta.rutenderplan.ruvkusvill.ruwildberries.ru
-x5media.ruauto.rucdek.ruhabrastorage.orgheadhunter.rumyapelsin.ruavito.stsberbank.ru
-sputnik.ru	x5club.ru
-yandex.net	magnit.ruozon.ruozone.rusaby.ru	sbis.link
-mts.ru	t2.ru
-tinkoff.ru
-adjust.com
-megafon.rumosobleirc.ruozon.kzozon.market	qsrapp.ruavito.rubitrix24.rucdek.shoppingperekrestok.ruwibes.ruavtodor-tr.ru	detmir.stdomopult.rumedsi.ru	myspar.ru	paywb.com
-rzd.ru
-ad-cdek.rudbankcloud.com
+RUSSIAdbankcloud.ru	detmir.stheadhunter.ruleroymerlin.ruozon.travel
+vtb.ruwildberries.ru	x5.ruauto.rugu-st.runalog.ru	rutube.rusberbank.ruyandexcloud.net
+ad-cdek.rugosuslugi.ru	pochta.ruwbbasket.ru
+x5paket.rubitrix24.net
+genotek.ruhabrastorage.org
+megafon.ruozon.globalx5static.netavtodor-tr.rumedsi.rusbis.ruvkusnoitochka.ru	magnit.rudomopult.rualfabank.ru
+beeline.ru
+yandex.net
+adjust.comcdek.ru
+gov.ruhabr.comozon.marketperekrestok.rurendez-vous.rurutubelist.rubestbenefits.rucdn-tinkoff.ru	mosreg.ru	qsrapp.ru	sbis.link	t2.rutenderplan.ru	twinby.rucdek.shoppingozone.ru
+tinkoff.ru	wb.rubitrix24.rudbankcloud.com	lamoda.rulmcdn.ru	paywb.comsber.ru	tensor.ruwibes.ruavito.st
+mts.ruonepricecoffee.comreso.rutbank.rumosenergosbyt.ru	questa.ruvkusvill.ru
+x5media.rubitrix24.com	detmir.rumyapelsin.ruozon.appozon.comrussianpost.ru
+mvd.ru	myspar.ruozon.devozon.kzgazprombank.ru2gis.comavito.rudetmir-stats.ru
+5ka.ru	hh.ru
+invitro.rulkk-mosobleirc.ruozon.ru
+rzd.rusaby.ru
+sputnik.ru2gis.ru
+mos.rumosobleirc.ru	vk.ru	x5club.ru
 Υ
-VK	ok.ruskillfactory.ruvkmessenger.commycdn.me	vk.ruvkontakte.ruvkuseraudio.netmail.ruskillbox.rutamtam.chatvkuseraudio.com	yandex.ru
-max.ru	cdn-vk.rucian.ru	gb.ru
-rustore.ruvk-portal.net
-vk.commvk.comtetrika-school.ruvk.team
-yandex.com
-yandex.netdzen.ru	vk.mevkuservideo.netaliexpress.ru	sferum.ruvk-apps.com	vk-cdn.mevkcache.comvkmessenger.app	mradx.netokcdn.ru	vkplay.ruvkuservideo.ru
-vkvideo.ruvkcloud-static.ruoneme.ru
-vk-cdn.netvkclips.appvkusercdn.ruvkuserlive.netapptracer.ruuserapi.com
-vk.companyvk.link	vk.designvkgo.app
+VK
+vk.com	vkplay.ru	yandex.rudzen.rumvk.comvk.teamoneme.ru
+vk-cdn.netvkuservideo.ru
+rustore.ruvk-analytics.ru	vk.ccvkuserphoto.ru	sferum.ruuserapi.com	vk.designvkcache.comvkuseraudio.netvk-portal.netvk.linkvkusercdn.ru
+max.rumycdn.me	vk.mevkgo.appvkuseraudio.ru
+vkvideo.ru
+yandex.netaliexpress.ru
+vk-apps.ruvkmessenger.comskillfactory.ru
 vklive.app
-vkuser.netyoula.ruuchi.ru
-vk-apps.ru	vk.ccvkuservideo.comvkuserphoto.ruvk-analytics.ruvkuseraudio.ru
+vkuser.netmail.ruvkclips.appvkcloud-static.ruvkuseraudio.comvkuservideo.netvk-apps.comvkuservideo.comskillbox.rutamtam.chat
+vk.companyapptracer.ru	cdn-vk.ru	mradx.netuchi.ru
+yandex.com	gb.ru	ok.ru	vk-cdn.mevkmessenger.appcian.rutetrika-school.ru	vk.ruokcdn.ruvkontakte.ruvkuserlive.netyoula.ru
 Ξ
-YANDEXdzeninfra.ru	yandex.pt	yandex.sx	yandex.tmyandexsport.ru
-edadeal.rukinopoisk.ruruscorpora.ru	ya.ru	yandex.de	yandex.mdyandex.net.ru	yandex.nupunto.ruwebvisor.org	yandex.ee	yandex.ie	yandex.no	yandex.pl	yandex.skyandexcloud.kzavto.rumetrika.yandex	yandex.azyandex.jobs	yandex.kzyandexcloud.netyandexcom.netzenadservices.net	yandex.it	yandex.kgclstorage.netstatic-storage.netvideo-yandex.ru	yantp.net
-yastat.net
-podberi.ruyandex.com.tr	yandex.lt	yandex.styandex.aero
-zen.me	yandex.mx	yandex.tjyandexadexchange.netauto.yandexyandex.asia	yandex.dkyandex.mobi
-bringly.ruyandex-video.ruyandex.cloud	yandex.lu	yandex.royandexmetrica.com
-com.am
-naydex.netpunto-switcher.ruyandex.co.ilyandex.com.ru	yandex.es	yandex.lv
-yandex.org	yandex.by	yandex.eu	yandex.ru	yandex.soyastatic-net.ruymvccb7b8b.ruadmetrica.ruauto.ru	yads.techyandex-bank.netyandex.com.ua
-yandex.netadfox.rudzen.ru
-eda.yandexyandex-team.ru	yandex.do	yandex.in	yandex.ua	yandex.uz
-yandex.comyandexwebcache.orgyastatic.netymetrica1.comberu.rurostaxi.orgvideoyandex.ruwebvisor.com	yandex.fi	yandex.fr	yandex.qa	yandex.rs
-com.ge
+YANDEXyandex.jobs
+edadeal.ruvideoyandex.ruyandex.com.tr	yandex.tjzenadservices.netauto.ru
+naydex.netruscorpora.ruvideo-yandex.ruyandex-bank.net	yandex.uayandexwebcache.org
+eda.yandex	yandex.az	yandex.kz	yandex.nu
+yastat.net
+com.amstatic-storage.netyandex.com.ru
+yandex.org	yandex.plauto.yandex
+bringly.ru	yandex.es	yandex.lv	yandex.sxdzeninfra.rukinopoisk.ru	yads.tech	yandex.fr	yandex.it	yandex.lu
+yandex.netyandexadexchange.netadfox.rupunto.ru	yandex.uzyandexcloud.netyastatic-net.ruyastatic.netymetrica1.com
+zen.me	yandex.mxyandexsport.ru	yandex.kgwebvisor.orgyandex.asia
+yandex.comyandex.com.ua	yandex.inyandex.mobi	yandex.rorostaxi.orgwebvisor.com	yandex.de	yandex.md	yandex.ru	yandex.styandexcloud.kzyandexmetrica.comberu.ruclstorage.netdzen.ru	yandex.byymvccb7b8b.ruadmetrica.rumetrika.yandex	yandex.sk	yandex.soyandexcom.net	yantp.netavto.ru	yandex.dk	yandex.ee	yandex.fi	yandex.ptyandex.cloud	yandex.ie	yandex.no	yandex.qa	yandex.tm
+podberi.rupunto-switcher.ruyandex-team.ru	yandex.eu	yandex.rs
+com.ge	ya.ruyandex-video.ruyandex.aeroyandex.co.il	yandex.do	yandex.ltyandex.net.ru
