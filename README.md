@@ -1,6 +1,6 @@
 # IPLIST GEOFILES
 
-Automated build system for `geosite.dat` and `geoip.dat` for routing. Auto-updated every 2 days.
+automated build system for `geosite.dat` and `geoip.dat` for routing. auto-updated every 2 days.
 
 ---
 
