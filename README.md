@@ -8,7 +8,7 @@ automated build system for **geosite.dat** and **geoip.dat** for routing. auto-u
 
 ---
 
-### download Links
+### links
 
 | File | GitHub Raw | jsDelivr CDN |
 | :--- | :--- | :--- |
