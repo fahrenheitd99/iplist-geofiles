@@ -123,7 +123,7 @@ automated build system for **geosite.dat** and **geoip.dat** for routing. auto-u
 ---
 
 <details>
-<summary><b>ruleset for Fluffify, v2rayNG and v2rayN (click to expand)</b></summary>
+<summary><b>ruleset (click to expand)</b></summary>
 
 <br>
 
