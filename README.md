@@ -137,6 +137,6 @@ automated build system for **geosite.dat** and **geoip.dat** for routing. auto-u
 ```
 </details>
 
-**data sources:** https://iplist.opencck.org • https://beta.iplist.opencck.org • https://russia.iplist.opencck.org
+**data sources:** https://iplist.opencck.org | https://beta.iplist.opencck.org | https://russia.iplist.opencck.org
 
 
