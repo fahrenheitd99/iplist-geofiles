@@ -1,4 +1,7 @@
 # IPLIST GEOFILES
+<!-- README-I18N:START -->
+[English](./README.md) | **Русский**
+<!-- README-I18N:END -->
 
 автоматическая сбора **geosite.dat** и **geoip.dat**, обновляется каждые 2 дня
 
