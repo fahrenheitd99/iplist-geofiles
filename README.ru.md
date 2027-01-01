@@ -1,6 +1,6 @@
 # IPLIST GEOFILES
 
-automated build system for `geosite.dat` and `geoip.dat` for routing. auto-updated every 2 days.
+автоматическая сбора 'geosite.dat' и 'geoip.dat', обновляется каждые 2 дня
 
 ---
 
@@ -8,16 +8,16 @@ automated build system for `geosite.dat` and `geoip.dat` for routing. auto-updat
 
 ---
 
-### download Links
+### ссылки
 
-| File | GitHub Raw | jsDelivr CDN |
+| файл | GitHub Raw | jsDelivr CDN |
 | :--- | :--- | :--- |
 | **`geosite.dat`** | https://raw.githubusercontent.com/fahrenheitd99/iplist-geofiles/main/geosite.dat | https://cdn.jsdelivr.net/gh/fahrenheitd99/iplist-geofiles@main/geosite.dat |
 | **`geoip.dat`** | https://raw.githubusercontent.com/fahrenheitd99/iplist-geofiles/main/geoip.dat | https://cdn.jsdelivr.net/gh/fahrenheitd99/iplist-geofiles@main/geoip.dat |
 
 ---
 
-### all categories:
+### все категории(linux и windows тоже категории):
 
 <details>
 <summary><b>geosite.dat</b></summary>
@@ -118,13 +118,13 @@ automated build system for `geosite.dat` and `geoip.dat` for routing. auto-updat
 ---
 
 <details>
-<summary><b>ruleset for Fluffify, v2rayNG and v2rayN (click to expand)</b></summary>
+<summary><b>список правил (кликнуть чтобы открыть)</b></summary>
 
 <br>
 
 **domain Strategy:** IPIfNonMatch
 
-**rules source:** https://raw.githubusercontent.com/fahrenheitd99/iplist-geofiles/main/rules/v2rayn-rules.json
+**ссылка на правила:** https://raw.githubusercontent.com/fahrenheitd99/iplist-geofiles/main/rules/v2rayn-rules.json
 
 **raw JSON**:
 ```json
@@ -132,6 +132,6 @@ automated build system for `geosite.dat` and `geoip.dat` for routing. auto-updat
 ```
 </details>
 
-**data sources:** https://iplist.opencck.org • https://beta.iplist.opencck.org • https://russia.iplist.opencck.org
+**источники:** https://iplist.opencck.org | https://beta.iplist.opencck.org | https://russia.iplist.opencck.org
 
 
