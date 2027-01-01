@@ -1,4 +1,9 @@
 # IPLIST GEOFILES
+<!-- README-I18N:START -->
+**English** | [Русский](./README.ru.md)
+<!-- README-I18N:END -->
+
+---
 
 automated build system for **geosite.dat** and **geoip.dat** for routing. auto-updated every 2 days.
 
