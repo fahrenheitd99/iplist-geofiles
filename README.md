@@ -132,6 +132,6 @@ automated build system for `geosite.dat` and `geoip.dat` for routing. auto-updat
 ```
 </details>
 
-**Data Sources:** https://iplist.opencck.org • https://beta.iplist.opencck.org • https://russia.iplist.opencck.org
+**data sources:** https://iplist.opencck.org • https://beta.iplist.opencck.org • https://russia.iplist.opencck.org
 
 
